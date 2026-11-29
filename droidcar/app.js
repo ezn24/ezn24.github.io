@@ -2,6 +2,16 @@
 const repo='https://github.com/ezn24/DroidCar';
 const imageBase='https://raw.githubusercontent.com/ezn24/DroidCar/neo/docs/screenshots/';
 const words={
+headunit:["相容車機","兼容车机","Compatible head unit"],
+roadmap:["查看完整路線圖與測試狀況","查看完整路线图与测试状况","View the roadmap and testing status"],
+aaDesc:["支援 USB 與無線連線，尚未實車測試；部分車機可能需要 Google 憑證。","支持 USB 与无线连接，尚未实车测试；部分车机可能需要 Google 证书。","USB and wireless support; real-car testing pending. Some head units may require Google certificates."],
+carlinkDesc:["已移植，尚未實車測試；目前沒有可用的無線測試台。","已移植，尚未实车测试；目前没有可用的无线测试台。","Ported; real-car testing pending. No wireless test bench currently available."],
+carlifeDesc:["無線連線已完成，尚未實車測試。","无线连接已完成，尚未实车测试。","Wireless connection implemented; real-car testing pending."],
+carplayDesc:["無線 CarPlay，支援相容車機及無線轉接盒。","无线 CarPlay，支持兼容车机及无线转接盒。","Wireless CarPlay for compatible head units and adapters."],
+experimental:["實驗性","实验性","Experimental"],
+available:["已支援","已支持","Available"],
+protocolText:["同一個「啟動連線」等待多種車機協定，先連上的協定會停止其他等待。所有協定共用同一套車機桌面。","同一个「启动连接」等待多种车机协议，先连上的协议会停止其他等待。所有协议共用同一套车机桌面。","One Start connection action waits for multiple protocols; the first successful connection stops the other listeners. All protocols share the same launcher."],
+protocolTitle:["不只 CarPlay。","不只 CarPlay。","Beyond CarPlay."],
 newFeatures:["更多車機整合功能。","更多车机集成功能。","More head-unit integrations."],
 tested:["通話、儀表與旋鈕功能已在 WinPlay 或 ChairPlay 驗證，尚未實車測試。","通话、仪表与旋钮功能已在 WinPlay 或 ChairPlay 验证，尚未实车测试。","Calls, cluster and physical controls have been verified with WinPlay or ChairPlay; real-car testing is pending."],
 releaseUnavailable:["暫時無法取得發佈資訊，請至 GitHub 查看最新版本。","暂时无法获取发布信息，请至 GitHub 查看最新版本。","Release information is unavailable. View the latest release on GitHub."],
@@ -15,7 +25,7 @@ controlsText:["支援車機旋鈕、搖桿與實體按鍵操作，相容車機�
 navExperience:['體驗','体验','Experience'],navSetup:['安裝','安装','Setup'],navDownload:['下載','下载','Download'],
 system:['跟隨系統','跟随系统','System'],light:['淺色','浅色','Light'],dark:['深色','深色','Dark'],
 tagline:['把熟悉的 Android 體驗，帶到你的車機。','把熟悉的 Android 体验，带到你的车机。','Bring your familiar Android experience to your car.'],
-intro:['透過無線 CarPlay 連接相容車機，在車載啟動器中使用地圖、音樂與手機應用程式。無須 Root，需要 Shizuku。','通过无线 CarPlay 连接兼容车机，在车载启动器中使用地图、音乐与手机应用。无需 Root，需要 Shizuku。','Connect to a compatible head unit over wireless CarPlay. Use maps, music and your phone apps in a car launcher. No root required; Shizuku is required.'],
+intro:["讓 Android 手機連接車機，在車載桌面使用地圖、音樂與應用程式。支援無線 CarPlay，並提供百度 CarLife、ICCOA CarLink 與 Android Auto 實驗性支援。無須 Root，需要 Shizuku。","让 Android 手机连接车机，在车载桌面使用地图、音乐与应用。支持无线 CarPlay，并提供百度 CarLife、ICCOA CarLink 与 Android Auto 实验性支持。无需 Root，需要 Shizuku。","Connect your Android phone to your head unit and use maps, music and apps. Wireless CarPlay is supported, with experimental Baidu CarLife, ICCOA CarLink and Android Auto support. No root required; Shizuku is required."],
 download:['下載最新版','下载最新版','Download latest'],source:['查看原始碼','查看源代码','View source'],actual:['實際車機介面','实际车机界面','Actual head-unit interface'],
 experienceTitle:['為車載介面而設計。','为车载界面而设计。','Designed for your dashboard.'],
 dashboardTitle:['地圖與音樂，並排呈現。','地图与音乐，并排呈现。','Maps and music, side by side.'],
@@ -34,16 +44,16 @@ setupTitle:['準備好，開始連線。','准备好，开始连接。','Get rea
 reqAndroid:['Android 手機；強制橫向需要 Android 14+。','Android 手机；强制横屏需要 Android 14+。','Android phone; force landscape requires Android 14+.'],
 reqShizuku:['安裝、啟動並授權 Shizuku，無須 Root。','安装、启动并授权 Shizuku，无需 Root。','Install, start and authorize Shizuku. No root required.'],
 shizukuLink:['Shizuku 官方網站','Shizuku 官方网站','Shizuku website'],
-reqCar:['支援無線 CarPlay 的車機，已與手機透過藍牙配對。','支持无线 CarPlay 的车机，已与手机通过蓝牙配对。','A wireless CarPlay-compatible head unit paired with your phone via Bluetooth.'],
+reqCar:["支援無線 CarPlay 並已與手機完成藍牙配對，或支援 CarLife、CarLink、Android Auto 的車機（實驗性）。","支持无线 CarPlay 并已与手机完成蓝牙配对，或支持 CarLife、CarLink、Android Auto 的车机（实验性）。","A head unit supporting wireless CarPlay and paired over Bluetooth, or one supporting CarLife, CarLink or Android Auto (experimental)."],
 step1:['安裝 DroidCar，首次啟動時閱讀並同意免責聲明。','安装 DroidCar，首次启动时阅读并同意免责声明。','Install DroidCar and read and accept the disclaimer on first launch.'],
 step2:['啟動 Shizuku，並在 DroidCar 首頁授權。','启动 Shizuku，并在 DroidCar 首页授权。','Start Shizuku and grant access from DroidCar.'],
-step3:['開啟車機的無線 CarPlay 配對模式，在手機點選開始連線。','开启车机的无线 CarPlay 配对模式，在手机点击开始连接。','Enable wireless CarPlay pairing on the head unit and tap Start connection on your phone.'],
+step3:["啟用車機的相容連線模式，在手機點選啟動連線；CarPlay 需先完成藍牙配對。","启用车机的兼容连接模式，在手机点击启动连接；CarPlay 需先完成蓝牙配对。","Enable the compatible connection mode on your head unit and tap Start connection. CarPlay requires Bluetooth pairing first."],
 step4:['連線後車機會出現主畫面，可透過手機或車機設定調整。','连接后车机将显示主界面，可通过手机或车机设置调整。','The dashboard appears once connected; adjust settings from the phone or head unit.'],
 safetyTitle:['使用前請注意','使用前请注意','Before you use it'],
 safety:['請在停車時連線與調整設定。行駛途中可能斷線，請保留原廠導航作為備援。','请在停车时连接与调整设置。行驶途中可能断线，请保留原厂导航作为备用。','Connect and change settings while parked. The connection may drop while driving; keep factory navigation as a backup.'],
 unofficial:['本專案與 Apple 或車廠無隸屬關係，未獲授權或認證，並非 MFi 產品。CarPlay 為 Apple 商標，僅用於說明相容性。','本项目与 Apple 或车厂无隶属关系，未获授权或认证，并非 MFi 产品。CarPlay 为 Apple 商标，仅用于说明兼容性。','This independent project is not affiliated with Apple or any car manufacturer, is not authorized or certified, and is not an MFi product. CarPlay is an Apple trademark used to describe compatibility.'],
 disclaimer:['完整免責聲明','完整免责声明','Full disclaimer'],downloadTitle:['下載 DroidCar。','下载 DroidCar。','Download DroidCar.'],
-signed:['正式簽名 APK','正式签名 APK','Signed release APK'],details:['版本資訊','版本信息','Release information'],releases:['所有版本','所有版本','All releases'],issues:['問題回報','问题反馈','Report an issue'],credits:['基於 CarDeck 的獨立 UI 衍生專案 · GPL-3.0 授權','基于 CarDeck 的独立 UI 衍生项目 · GPL-3.0 授权','Independent UI fork of CarDeck · GPL-3.0 license']
+signed:['正式簽名 APK','正式签名 APK','Signed release APK'],details:['版本資訊','版本信息','Release information'],releases:['所有版本','所有版本','All releases'],issues:['問題回報','问题反馈','Report an issue'],credits:["源自 CarDeck，經大幅改寫 · GPL-3.0 授權","源自 CarDeck，经过大幅改写 · GPL-3.0 授权","Originally forked from CarDeck, substantially rewritten · GPL-3.0 license"]
 };
 const get=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
 const save=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};

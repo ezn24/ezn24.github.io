@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="DroidCar — Android 車載啟動器，透過無線 CarPlay 連接相容車機。">
+  <meta name="description" content="DroidCar — Android 車載啟動器，支援無線 CarPlay 與多種實驗性車機協定。">
   <title>DroidCar — ezn24</title>
   <link rel="canonical" href="https://ezn24.github.io/droidcar/">
   <script>try{const t=localStorage.getItem('ezn24-theme');if(['light','dark','system'].includes(t))document.documentElement.dataset.theme=t}catch{}</script>
@@ -12,10 +12,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@118,620;118,800&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
   <link rel="stylesheet" href="../shared-motion.css?v=1">
   <script src="./vendor/marked.umd.js" defer></script>
-  <script src="./app.js?v=6" defer></script>
+  <script src="./app.js?v=7" defer></script>
   <script src="../scroll-instrument.js?v=20261120-sections" defer></script>
 </head>
 <body>
@@ -38,17 +38,18 @@
   </header>
   <main id="main" class="product-main">
     <section id="overview" class="hero wrap hero-content" data-instrument-label="DROIDCAR">
-      <div class="eyebrow">ANDROID / WIRELESS CARPLAY</div>
+      <div class="eyebrow">ANDROID / MULTI-PROTOCOL</div>
       <img class="icon" src="https://raw.githubusercontent.com/ezn24/DroidCar/neo/docs/images/icon.svg" width="88" height="88" alt="DroidCar">
       <h1>Droid<em>Car.</em></h1>
       <p class="lead" data-i="tagline">把熟悉的 Android 體驗，帶到你的車機。</p>
-      <p class="intro" data-i="intro">透過無線 CarPlay 連接相容車機，在車載啟動器中使用地圖、音樂與手機應用程式。無須 Root，需要 Shizuku。</p>
+      <p class="intro" data-i="intro">讓 Android 手機連接車機，在車載桌面使用地圖、音樂與應用程式。支援無線 CarPlay，並提供百度 CarLife、ICCOA CarLink 與 Android Auto 實驗性支援。無須 Root，需要 Shizuku。</p>
       <div class="actions"><a class="button primary download-link" href="https://github.com/ezn24/DroidCar/releases/latest"><span data-i="download">下載最新版</span><span aria-hidden="true">↗</span></a><a class="button" href="https://github.com/ezn24/DroidCar"><span data-i="source">查看原始碼</span><span aria-hidden="true">↗</span></a></div>
       <div class="release-inline"><span class="version">—</span> · Android 12+ · GPL-3.0</div>
       <figure class="dashboard"><img src="https://raw.githubusercontent.com/ezn24/DroidCar/neo/docs/screenshots/car-1920x720.png" alt="DroidCar dashboard" width="1920" height="720" fetchpriority="high"><figcaption><span data-i="actual">實際車機介面</span><span>1920 × 720</span></figcaption></figure>
     </section>
     <section id="experience" data-instrument-label="EXPERIENCE" class="wrap section">
       <div class="eyebrow reveal-target">THE EXPERIENCE</div><h2 class="reveal-target" data-i="experienceTitle">為車載介面而設計。</h2>
+      <div class="reveal-target protocol-section"><div class="eyebrow">MULTI-PROTOCOL</div><h3 data-i="protocolTitle">不只 CarPlay。</h3><p data-i="protocolText">同一個「啟動連線」等待多種車機協定，先連上的協定會停止其他等待。所有協定共用同一套車機桌面。</p><div class="protocol-grid"><article><div class="protocol-status available" data-i="available">已支援</div><h4>Apple CarPlay</h4><p data-i="carplayDesc">無線 CarPlay，支援相容車機及無線轉接盒。</p></article><article><div class="protocol-status experimental" data-i="experimental">實驗性</div><h4>Baidu CarLife</h4><p data-i="carlifeDesc">無線連線已完成，尚未實車測試。</p></article><article><div class="protocol-status experimental" data-i="experimental">實驗性</div><h4>ICCOA CarLink</h4><p data-i="carlinkDesc">已移植，尚未實車測試；目前沒有可用的無線測試台。</p></article><article><div class="protocol-status experimental" data-i="experimental">實驗性</div><h4>Android Auto</h4><p data-i="aaDesc">支援 USB 與無線連線，尚未實車測試；部分車機可能需要 Google 憑證。</p></article></div><a class="text-link" href="https://github.com/ezn24/DroidCar/blob/neo/README.zh-TW.md" data-i="roadmap">查看完整路線圖與測試狀況</a></div>
       <div class="reveal-target feature-layout">
         <div><h3 data-i="dashboardTitle">地圖與音樂，並排呈現。</h3><p data-i="dashboardText">可直接拖曳、縮放地圖，並從主畫面切換至應用程式頁面。Dock 提供時間、訊號、電量和執行中的應用程式。</p>
         <div class="divider"></div><h3 data-i="layoutTitle">適應不同車機尺寸。</h3><p data-i="layoutText">寬螢幕使用左右分割，較窄螢幕預設將 Dock 移到底部。選擇尺寸查看實際畫面。</p>
@@ -60,12 +61,12 @@
       <div class="reveal-target new-features"><div class="eyebrow">MORE ON THE ROAD</div><h3 data-i="newFeatures">更多車機整合功能。</h3><div class="feature-grid"><article><h4 data-i="callsTitle">車機通話</h4><p data-i="callsText">支援電話及 WhatsApp、Telegram、微信通話卡片，車機麥克風與通話音訊整合。</p></article><article><h4 data-i="clusterTitle">儀表與 HUD</h4><p data-i="clusterText">向相容儀表傳送轉向導航、車道指示與播放資訊；支援獨立的儀表副螢幕。</p></article><article><h4 data-i="controlsTitle">旋鈕與多指觸控</h4><p data-i="controlsText">支援車機旋鈕、搖桿與實體按鍵操作，相容車機可使用雙指縮放。</p></article></div><p class="feature-note" data-i="tested">通話、儀表與旋鈕功能已在 WinPlay 或 ChairPlay 驗證，尚未實車測試。</p></div>
     </section>
     <section id="setup" data-instrument-label="SETUP" class="wrap section"><div class="eyebrow reveal-target">GET STARTED</div><h2 class="reveal-target" data-i="setupTitle">準備好，開始連線。</h2>
-      <div class="reveal-target requirements"><div><strong>Android 12+</strong><p data-i="reqAndroid">Android 手機；強制橫向需要 Android 14+。</p></div><div><strong>Shizuku</strong><p data-i="reqShizuku">安裝、啟動並授權 Shizuku，無須 Root。</p><a href="https://shizuku.rikka.app/" data-i="shizukuLink">Shizuku 官方網站</a></div><div><strong>Wireless CarPlay</strong><p data-i="reqCar">支援無線 CarPlay 的車機，已與手機透過藍牙配對。</p></div></div>
-      <ol class="reveal-target steps"><li data-i="step1">安裝 DroidCar，首次啟動時閱讀並同意免責聲明。</li><li data-i="step2">啟動 Shizuku，並在 DroidCar 首頁授權。</li><li data-i="step3">開啟車機的無線 CarPlay 配對模式，在手機點選開始連線。</li><li data-i="step4">連線後車機會出現主畫面，可透過手機或車機設定調整。</li></ol>
+      <div class="reveal-target requirements"><div><strong>Android 12+</strong><p data-i="reqAndroid">Android 手機；強制橫向需要 Android 14+。</p></div><div><strong>Shizuku</strong><p data-i="reqShizuku">安裝、啟動並授權 Shizuku，無須 Root。</p><a href="https://shizuku.rikka.app/" data-i="shizukuLink">Shizuku 官方網站</a></div><div><strong data-i="headunit">相容車機</strong><p data-i="reqCar">支援無線 CarPlay 並已與手機完成藍牙配對，或支援 CarLife、CarLink、Android Auto 的車機（實驗性）。</p></div></div>
+      <ol class="reveal-target steps"><li data-i="step1">安裝 DroidCar，首次啟動時閱讀並同意免責聲明。</li><li data-i="step2">啟動 Shizuku，並在 DroidCar 首頁授權。</li><li data-i="step3">啟用車機的相容連線模式，在手機點選啟動連線；CarPlay 需先完成藍牙配對。</li><li data-i="step4">連線後車機會出現主畫面，可透過手機或車機設定調整。</li></ol>
       <aside class="reveal-target notice"><strong data-i="safetyTitle">使用前請注意</strong><p data-i="safety">請在停車時連線與調整設定。行駛途中可能斷線，請保留原廠導航作為備援。</p><p data-i="unofficial">本專案與 Apple 或車廠無隸屬關係，未獲授權或認證，並非 MFi 產品。CarPlay 為 Apple 商標，僅用於說明相容性。</p><a href="https://github.com/ezn24/DroidCar/blob/neo/DISCLAIMER.md" data-i="disclaimer">完整免責聲明</a></aside>
     </section>
     <section id="download" data-instrument-label="DOWNLOAD" class="wrap section"><div class="eyebrow reveal-target">RELEASES / ANDROID</div><h2 class="reveal-target" data-i="downloadTitle">下載 DroidCar。</h2><div class="reveal-target download-panel"><div><strong class="version">—</strong><p id="release-date"></p><p id="release-info" data-i="signed">正式簽名 APK</p></div><a class="button primary download-link" href="https://github.com/ezn24/DroidCar/releases/latest"><span data-i="download">下載最新版</span><span aria-hidden="true">↗</span></a></div><details><summary data-i="details">版本資訊</summary><div id="release-notes" class="release-markdown" aria-live="polite"></div></details><div class="inline-links"><a href="https://github.com/ezn24/DroidCar/releases" data-i="releases">所有版本</a><a href="https://github.com/ezn24/DroidCar/issues" data-i="issues">問題回報</a></div></section>
   </main>
-  <footer class="wrap"><a href="../">ezn24 / personal space</a><span data-i="credits">基於 CarDeck 的獨立 UI 衍生專案 · GPL-3.0 授權</span><a href="https://github.com/shaonialife/cardeck">CarDeck upstream</a></footer>
+  <footer class="wrap"><a href="../">ezn24 / personal space</a><span data-i="credits">源自 CarDeck，經大幅改寫 · GPL-3.0 授權</span><a href="https://github.com/shaonialife/cardeck">CarDeck upstream</a></footer>
 </body>
 </html>
