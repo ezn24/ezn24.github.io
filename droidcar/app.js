@@ -2,6 +2,16 @@
 const repo='https://github.com/ezn24/DroidCar';
 const imageBase='https://raw.githubusercontent.com/ezn24/DroidCar/neo/docs/screenshots/';
 const words={
+lockScreen:["手機鎖屏時繼續投放","手机锁屏时继续投放","Keep streaming while the phone is locked"],
+mapAmapCaption:["高德地圖車機版","高德地图车机版","Amap Auto"],
+mapWazeCaption:["Waze · 車機介面","Waze · 车机界面","Waze · car interface"],
+mapGoogleCaption:["Google 地圖 · 車機介面","Google 地图 · 车机界面","Google Maps · car interface"],
+mapsAmap:["高德地圖","高德地图","Amap Auto"],
+mapsWaze:["Waze","Waze","Waze"],
+mapsGoogle:["Google 地圖","Google 地图","Google Maps"],
+mapsNote:["Google 地圖與 Waze 需使用相容版本，並非原版商店 App 直接支援。","Google 地图与 Waze 需使用兼容版本，并非原版商店 App 直接支持。","Google Maps and Waze require compatible versions; stock store apps do not directly support this interface."],
+mapsText:["支援相容版本的 Google 地圖與 Waze 車機介面，以及高德地圖車機版。一般地圖 App 仍可使用手機版畫面。","支持兼容版本的 Google 地图与 Waze 车机界面，以及高德地图车机版。普通地图 App 仍可使用手机版界面。","Compatible versions of Google Maps and Waze can display their car interfaces, while Amap Auto runs directly. Other map apps can still use their phone interface."],
+mapsTitle:["熟悉的地圖，車機專用介面。","熟悉的地图，车机专用界面。","Your maps, designed for the car."],
 headunit:["相容車機","兼容车机","Compatible head unit"],
 roadmap:["查看完整路線圖與測試狀況","查看完整路线图与测试状况","View the roadmap and testing status"],
 aaDesc:["支援 USB 與無線連線，尚未實車測試；部分車機可能需要 Google 憑證。","支持 USB 与无线连接，尚未实车测试；部分车机可能需要 Google 证书。","USB and wireless support; real-car testing pending. Some head units may require Google certificates."],
@@ -24,8 +34,8 @@ controlsText:["支援車機旋鈕、搖桿與實體按鍵操作，相容車機�
 
 navExperience:['體驗','体验','Experience'],navSetup:['安裝','安装','Setup'],navDownload:['下載','下载','Download'],
 system:['跟隨系統','跟随系统','System'],light:['淺色','浅色','Light'],dark:['深色','深色','Dark'],
-tagline:['把熟悉的 Android 體驗，帶到你的車機。','把熟悉的 Android 体验，带到你的车机。','Bring your familiar Android experience to your car.'],
-intro:["讓 Android 手機連接車機，在車載桌面使用地圖、音樂與應用程式。支援無線 CarPlay，並提供百度 CarLife、ICCOA CarLink 與 Android Auto 實驗性支援。無須 Root，需要 Shizuku。","让 Android 手机连接车机，在车载桌面使用地图、音乐与应用。支持无线 CarPlay，并提供百度 CarLife、ICCOA CarLink 与 Android Auto 实验性支持。无需 Root，需要 Shizuku。","Connect your Android phone to your head unit and use maps, music and apps. Wireless CarPlay is supported, with experimental Baidu CarLife, ICCOA CarLink and Android Auto support. No root required; Shizuku is required."],
+tagline:["讓 Android 手機像 iPhone 一樣連上車機。","让 Android 手机像 iPhone 一样连上车机。","Connect your Android phone to your car like an iPhone."],
+intro:["透過無線 CarPlay 直接連接相容車機，無須轉接盒、改裝車機或 Root，只需要 Shizuku。CarLife、ICCOA CarLink 與 Android Auto 為實驗性支援。","通过无线 CarPlay 直接连接兼容车机，无需转接盒、改装车机或 Root，只需要 Shizuku。CarLife、ICCOA CarLink 与 Android Auto 为实验性支持。","Connect directly to a compatible wireless CarPlay head unit with no adapter, car modifications or root; only Shizuku is required. CarLife, ICCOA CarLink and Android Auto are experimental."],
 download:['下載最新版','下载最新版','Download latest'],source:['查看原始碼','查看源代码','View source'],actual:['實際車機介面','实际车机界面','Actual head-unit interface'],
 experienceTitle:['為車載介面而設計。','为车载界面而设计。','Designed for your dashboard.'],
 dashboardTitle:['地圖與音樂，並排呈現。','地图与音乐，并排呈现。','Maps and music, side by side.'],
@@ -130,6 +140,27 @@ document.querySelectorAll('[data-shot]').forEach(button=>{
     fade.finished.then(()=>current.remove(),()=>current.remove());
   });
 });
+
+// Map screenshots are read directly from the current DroidCar branch.
+const mapFrame=document.getElementById('map-frame');
+let mapRequest=0;
+document.querySelectorAll('[data-map]').forEach(button=>button.addEventListener('click',async()=>{
+  const request=++mapRequest; const next=new Image(); next.src=imageBase+button.dataset.map;
+  next.alt=button.textContent;
+  try{await next.decode()}catch{return}
+  if(request!==mapRequest)return;
+  const current=mapFrame.querySelector('#map-image');if(current.src===next.src)return;
+  document.querySelectorAll('[data-map]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  mapFrame.querySelectorAll('.outgoing').forEach(el=>el.remove());
+  current.removeAttribute('id');current.classList.add('outgoing');current.setAttribute('aria-hidden','true');
+  next.id='map-image';mapFrame.append(next);
+  mapFrame.style.aspectRatio=next.naturalWidth+'/'+next.naturalHeight;
+  const cap=document.getElementById('map-caption');cap.dataset.i=button.dataset.caption;renderLanguage();
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!next.animate){current.remove();return}
+  next.animate([{opacity:0,transform:'scale(.985)'},{opacity:1,transform:'scale(1)'}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'});
+  const fade=current.animate([{opacity:1},{opacity:0}],{duration:400,easing:'ease'});fade.finished.then(()=>current.remove(),()=>current.remove());
+}));
+
 function validDownload(value){
   try{const url=new URL(value);return url.origin==='https://github.com'&&url.pathname.toLowerCase().startsWith('/ezn24/droidcar/releases/download/')&&url.pathname.endsWith('.apk')}catch{return false}
 }
