@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-03T07:06:51.977892+00:00",
+  "fetchedAt": "2026-12-04T07:52:25.256863+00:00",
   "repos": [
     {
       "name": ".github",
       "description": null,
       "html_url": "https://github.com/ezn24/.github",
-      "pushed_at": "2026-12-02T20:08:51Z",
+      "pushed_at": "2026-12-03T23:49:13Z",
       "language": null,
       "fork": false,
       "stargazers_count": 0,
@@ -258,19 +258,19 @@
       "name": "DroidCar",
       "description": "DroidCar allows Android phones to connect to CarPlay Head-unit, just like an iPhone, without root.",
       "html_url": "https://github.com/ezn24/DroidCar",
-      "pushed_at": "2026-11-29T14:07:31Z",
+      "pushed_at": "2026-12-04T07:25:38Z",
       "language": "Kotlin",
       "fork": false,
-      "stargazers_count": 6,
+      "stargazers_count": 7,
       "forks_count": 0,
       "archived": false,
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-11-29T13:58:55Z",
-        "sha": "38d7f55592ca7a532273813fa18fe2ce4577152e"
+        "date": "2026-12-04T07:19:32Z",
+        "sha": "b8866115bcc1ab34691bde46103373e522de5a00"
       },
-      "activityScannedAtPush": "2026-11-29T14:07:31Z"
+      "activityScannedAtPush": "2026-12-04T07:25:38Z"
     },
     {
       "name": "epic-free-games-claim",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-02T02:15:30Z",
+      "pushed_at": "2026-12-04T07:27:21Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,
@@ -507,7 +507,7 @@
       "name": "Language-Selector-Neo",
       "description": "Language Selector Neo, allows users select individual app languages (Android 13+)",
       "html_url": "https://github.com/ezn24/Language-Selector-Neo",
-      "pushed_at": "2026-11-30T03:26:31Z",
+      "pushed_at": "2026-12-03T12:40:01Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 15,
@@ -516,10 +516,10 @@
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-11-19T18:05:14Z",
-        "sha": "8038bf591c520bd59d1e67c3d20372dbeaa97c78"
+        "date": "2026-12-03T12:35:22Z",
+        "sha": "7c823f50b0f1e1da5017ad34b32fde8fb84962d5"
       },
-      "activityScannedAtPush": "2026-11-30T03:26:31Z"
+      "activityScannedAtPush": "2026-12-03T12:40:01Z"
     },
     {
       "name": "livebridge",
