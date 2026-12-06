@@ -44,7 +44,7 @@ function renderRepos() {
   grid.innerHTML = list.length ? list.map((r,i) => {
     const url = 'https://github.com/' + ACCOUNT + '/' + encodeURIComponent(r.name);
     const symbol = /lang|trans|locale|zh_/i.test(r.name) ? '文 / A' : /android|dex|gym/i.test(r.name) ? '⌘' : /ntfy/i.test(r.name) ? '↗' : '{ }';
-    const image = r.name.toLowerCase() === 'droidcar' ? 'https://raw.githubusercontent.com/ezn24/DroidCar/neo/docs/images/icon.svg' : '';
+    const image = r.name.toLowerCase() === 'droidcar' ? 'https://raw.githubusercontent.com/ezn24/DroidCar/main/docs/images/icon.svg' : '';
     const isRecent = i >= featured.length + starred.length;
     const authored = isRecent ? authoredCommits.get(r.name) : null;
     const dateValue = authored?.date ?? r.pushed_at;
