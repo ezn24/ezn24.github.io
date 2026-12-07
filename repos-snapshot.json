@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-06T20:26:28.944838+00:00",
+  "fetchedAt": "2026-12-07T07:59:44.064047+00:00",
   "repos": [
     {
       "name": ".github",
       "description": null,
       "html_url": "https://github.com/ezn24/.github",
-      "pushed_at": "2026-12-06T05:52:37Z",
+      "pushed_at": "2026-12-07T06:18:20Z",
       "language": null,
       "fork": false,
       "stargazers_count": 0,
@@ -258,19 +258,19 @@
       "name": "DroidCar",
       "description": "DroidCar allows Android phones to connect to CarPlay Head-unit, just like an iPhone, without root.",
       "html_url": "https://github.com/ezn24/DroidCar",
-      "pushed_at": "2026-12-06T20:08:35Z",
+      "pushed_at": "2026-12-07T00:09:32Z",
       "language": "Kotlin",
       "fork": false,
-      "stargazers_count": 11,
+      "stargazers_count": 13,
       "forks_count": 2,
       "archived": false,
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-12-06T20:03:52Z",
-        "sha": "7750c6bb9cadb64f8ec2b8443ebc1943cc6b7e2d"
+        "date": "2026-12-07T00:03:58Z",
+        "sha": "14e1483d0470aff714efcf6ab2a5df93d588404b"
       },
-      "activityScannedAtPush": "2026-12-06T20:08:35Z"
+      "activityScannedAtPush": "2026-12-07T00:09:32Z"
     },
     {
       "name": "epic-free-games-claim",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-06T08:35:16Z",
+      "pushed_at": "2026-12-06T20:27:42Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,
@@ -334,7 +334,7 @@
       "name": "fcitx5-android",
       "description": "Fcitx5 input method framework and engines ported to Android",
       "html_url": "https://github.com/ezn24/fcitx5-android",
-      "pushed_at": "2026-11-18T08:14:48Z",
+      "pushed_at": "2026-12-07T01:47:37Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 0,
@@ -343,10 +343,10 @@
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-11-18T08:14:47Z",
-        "sha": "209554acd9c0ebd99e5d9fabb4ee735d4009da42"
+        "date": "2026-12-07T01:31:32Z",
+        "sha": "b55ab5510dc7612a7bd285efc69ebb6206e01676"
       },
-      "activityScannedAtPush": "2026-11-18T08:14:48Z"
+      "activityScannedAtPush": "2026-12-07T01:47:37Z"
     },
     {
       "name": "gallery-zh_TW",
@@ -507,7 +507,7 @@
       "name": "Language-Selector-Neo",
       "description": "Language Selector Neo, allows users select individual app languages (Android 13+)",
       "html_url": "https://github.com/ezn24/Language-Selector-Neo",
-      "pushed_at": "2026-12-03T12:40:01Z",
+      "pushed_at": "2026-12-06T21:10:23Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 15,
@@ -519,7 +519,7 @@
         "date": "2026-12-03T12:35:22Z",
         "sha": "7c823f50b0f1e1da5017ad34b32fde8fb84962d5"
       },
-      "activityScannedAtPush": "2026-12-03T12:40:01Z"
+      "activityScannedAtPush": "2026-12-06T21:10:23Z"
     },
     {
       "name": "livebridge",
