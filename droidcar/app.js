@@ -3,9 +3,12 @@ const repo='https://github.com/ezn24/DroidCar';
 const imageBase='https://raw.githubusercontent.com/ezn24/DroidCar/main/docs/screenshots/';
 const words={
 inAppUpdates:["App 內可手動檢查 GitHub 更新、查看版本資訊，也可在診斷設定停用自動檢查。下載檔案會在開啟系統安裝程式前驗證 SHA-256。","App 内可手动检查 GitHub 更新、查看版本信息，也可在诊断设置关闭自动检查。下载文件会在打开系统安装程序前验证 SHA-256。","Check GitHub updates and release notes in the app, or turn off automatic checks in Diagnostics. Downloads are SHA-256 verified before the system installer opens."],
-sessionImprovements:["地圖與媒體畫面以 30 Hz 運作以減少發熱；診斷可複製完整工作階段日誌。","地图与媒体画面以 30 Hz 运行以减少发热；诊断可复制完整会话日志。","Map and media screens run at 30 Hz to reduce heat; diagnostics can copy the complete session log."],
-developmentTitle:["開發分支近況","开发分支近况","From the development branch"],
-developmentText:["開發分支已加入預設音樂 App 設定、重連後恢復地圖，以及藍牙連線診斷。CarPlay 測試版已在 2019 BMW 118i F20（iDrive 6）實車確認可無線連線，並改善 Cadillac CT5 的畫面中斷與重連。正式版功能請以版本資訊為準。","开发分支已加入默认音乐 App 设置、重连后恢复地图，以及蓝牙连接诊断。CarPlay 测试版已在 2019 BMW 118i F20（iDrive 6）实车确认可无线连接，并改善 Cadillac CT5 的画面中断与重连。正式版功能请以版本信息为准。","The development branch adds a default music app setting, map restoration after reconnecting, and Bluetooth connection diagnostics. Wireless CarPlay was verified on a 2019 BMW 118i F20 (iDrive 6) using a test build. The branch also includes fixes for picture loss and reconnection on the Cadillac CT5. See the release notes for features included in the published APK."],
+sessionImprovements:["地圖與媒體畫面會跟隨車機連線的影格率，重連時會嘗試恢復先前的地圖。診斷可複製完整工作階段日誌。","地图与媒体画面会跟随车机连接的帧率，重连时会尝试恢复先前的地图。诊断可复制完整会话日志。","Maps and media follow the session frame rate. DroidCar attempts to restore the previous map after reconnecting. Diagnostics can copy the complete session log."],
+dockStyle:["Dock 樣式","Dock 样式","Dock style"],
+dockStandard:["一般 Dock","普通 Dock","Standard Dock"],
+dockFloating:["浮動 Dock","浮动 Dock","Floating Dock"],
+developmentTitle:["CarPlay 實車測試","CarPlay 实车测试","CarPlay real-car testing"],
+developmentText:["BMW 118i F20（iDrive 6）已確認無線連線、畫面、觸控與重連可用。VW Tiguan L 的畫面與觸控可用，但連線仍可能中斷。Cadillac CT5 已有實車回報確認投影與重新連線成功，後續觸控修正仍待複測。","BMW 118i F20（iDrive 6）已确认无线连接、画面、触控和重连可用。VW Tiguan L 的画面和触控可用，但连接仍可能中断。Cadillac CT5 已有实车反馈确认投屏与重新连接成功，后续触控修复仍待复测。","Wireless connection, display, touch and reconnection were verified on a BMW 118i F20 (iDrive 6). Display and touch work on the VW Tiguan L, though sessions can still drop. A Cadillac CT5 owner reported successful projection and reconnection. The subsequent touch fix awaits a real-car retest."],
 settingsPreview:["Dock、桌布與顯示設定可預覽選定車機的版面。","Dock、壁纸和显示设置可预览所选车机的布局。","Preview the selected head unit's layout in Dock, Wallpaper and Display settings."],
 diagnosticsReport:["可從診斷頁開啟 GitHub 問題表單並複製日誌。藍牙位址及 Wi-Fi／藍牙名稱預設會隱藏。","可从诊断页打开 GitHub 问题表单并复制日志。蓝牙地址及 Wi-Fi／蓝牙名称默认会隐藏。","Open a GitHub issue from Diagnostics and copy the log. Bluetooth addresses and Wi-Fi and Bluetooth names are hidden by default."],
 connectedCars:["每部車機分別保留顯示與連線設定；Dock 尺寸及儀表板版面可即時調整，無須重新連線。藍牙自動連線會沿用該車上次使用的協定。","每部车机分别保留显示与连接设置；Dock 尺寸及仪表板布局可实时调整，无需重新连接。蓝牙自动连接会沿用该车上次使用的协议。","Each head unit keeps its own display and connection settings. Adjust the dock and dashboard live; Bluetooth auto-connect uses the last protocol for that car."],
@@ -46,9 +49,9 @@ intro:["透過無線 CarPlay 直接連接相容車機，無須轉接盒、改裝
 download:['下載最新版','下载最新版','Download latest'],source:['查看原始碼','查看源代码','View source'],actual:['實際車機介面','实际车机界面','Actual head-unit interface'],
 experienceTitle:['為車載介面而設計。','为车载界面而设计。','Designed for your dashboard.'],
 dashboardTitle:['地圖與音樂，並排呈現。','地图与音乐，并排呈现。','Maps and music, side by side.'],
-dashboardText:["可直接拖曳、縮放地圖，並從主畫面切換至應用程式頁面。Dock 提供時間、訊號、電量、執行中的應用程式及音量控制。","可直接拖动、缩放地图，并从主界面切换至应用页面。Dock 提供时间、信号、电量、运行中的应用及音量控制。","Pan and zoom the map directly, then swipe to your apps. The Dock provides time, signal, battery, running apps and volume controls."],
+dashboardText:["可直接拖曳、縮放地圖，並從主畫面切換至應用程式頁面。Dock 的媒體卡可顯示播放資訊及調整媒體與導航音量，也可設定預設音樂 App。","可直接拖动、缩放地图，并从主界面切换至应用页面。Dock 的媒体卡可显示播放信息并调节媒体与导航音量，也可设置默认音乐 App。","Pan and zoom the map, then swipe to your apps. The Dock’s media card shows what’s playing and lets you adjust media and navigation volume. You can also choose a default music app."],
 layoutTitle:['適應不同車機尺寸。','适应不同车机尺寸。','Adapt to your display.'],
-layoutText:["寬螢幕使用左右分割，較窄螢幕預設將 Dock 移到底部。顯示設定可依車機調整畫面邊緣，避開原廠介面遮蓋的區域。選擇尺寸查看實際畫面。","宽屏使用左右分割，较窄屏幕默认将 Dock 移到底部。显示设置可按车机调整画面边缘，避开原厂界面遮挡的区域。选择尺寸查看实际画面。","Wide screens use a split view; narrower screens default to a bottom Dock. Adjust display margins for each head unit to keep content clear of the car's overlays. Choose a resolution to preview the layout."],
+layoutText:["寬螢幕使用左右分割，較窄螢幕預設將 Dock 移到底部。可依車機調整畫面邊緣與 App 顯示大小，也可選用浮動 Dock。選擇尺寸與樣式查看官方截圖。","宽屏使用左右分割，较窄屏幕默认将 Dock 移到底部。可按车机调整画面边缘和 App 显示大小，也可选用浮动 Dock。选择尺寸和样式查看官方截图。","Wide screens use a split view; narrower screens default to a bottom Dock. Adjust display margins and app scaling per car, or enable the floating Dock. Choose a size and style to view the official screenshots."],
 phoneTitle:['手機端，保持簡潔。','手机端，保持简洁。','Simple controls on your phone.'],
 phoneText:["全新 Material You 手機介面，浮動分頁列可在連線、車機及診斷之間滑動切換，跟隨系統配色，另有純黑深色模式。","全新 Material You 手机界面，浮动标签栏可在连接、车机及诊断之间滑动切换，跟随系统配色，另有纯黑深色模式。","Redesigned Material You phone interface with a floating tab bar for Connect, Car and Diagnostics, system colors and optional pure black dark mode."],
 audio:["車機媒體與導航音量可獨立調整，不影響手機音量；Android Auto 導航語音使用車機的導航音訊通道。","车机媒体与导航音量可独立调节，不影响手机音量；Android Auto 导航语音使用车机的导航音频通道。","Adjust car media and navigation volume independently without changing phone volume. Android Auto routes spoken directions through the car's navigation audio channel."],
@@ -84,6 +87,7 @@ function renderLanguage(){
   document.documentElement.lang=lang;
   const index=['zh-Hant','zh-Hans','en'].indexOf(lang);
   document.querySelectorAll('[data-i]').forEach(el=>{if(words[el.dataset.i])el.textContent=words[el.dataset.i][index]});
+  document.querySelectorAll('[data-i-label]').forEach(el=>el.setAttribute('aria-label',words[el.dataset.iLabel][index]));
   document.dispatchEvent(new Event('ui-language-change'));
   if(releaseDate)document.getElementById('release-date').textContent=new Date(releaseDate).toLocaleDateString(lang,{year:'numeric',month:'long',day:'numeric'});
 }
@@ -118,18 +122,38 @@ window.addEventListener('storage',()=>{for(const key of ['theme','language'])doc
 const frame=document.getElementById('resolution-frame');
 const caption=document.getElementById('resolution-caption');
 let shotRequest=0;
-document.querySelectorAll('[data-shot]').forEach(button=>{
+const resolutionButtons=[...document.querySelectorAll('[data-shot]')];
+const dockButtons=[...document.querySelectorAll('[data-dock]')];
+let selectedResolution=resolutionButtons[0];
+let selectedDock=dockButtons[0];
+resolutionButtons.forEach(button=>{
   if(!button.hasAttribute('aria-pressed'))button.setAttribute('aria-pressed','false');
-  button.addEventListener('click',async()=>{
+  button.addEventListener('click',()=>showScreenshot(button,selectedDock));
+});
+dockButtons.forEach(button=>{
+  button.addEventListener('click',()=>showScreenshot(selectedResolution,button));
+});
+
+async function showScreenshot(resolution,dock){
+    selectedResolution=resolution;
+    selectedDock=dock;
     const request=++shotRequest;
     const next=new Image();
     next.alt='Head unit resolution preview';
-    next.src=imageBase+button.dataset.shot;
-    try{await next.decode()}catch{return}
+    const suffix=dock.dataset.dock==='floating'?'-floating.png':'.png';
+    next.src=imageBase+resolution.dataset.shot.replace(/\.png$/,suffix);
+    try{await next.decode()}catch{
+      if(request===shotRequest){
+        selectedResolution=resolutionButtons.find(button=>button.getAttribute('aria-pressed')==='true');
+        selectedDock=dockButtons.find(button=>button.getAttribute('aria-pressed')==='true');
+      }
+      return;
+    }
     if(request!==shotRequest)return;
     const current=document.getElementById('resolution-image');
     if(current.src===next.src)return;
-    document.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    resolutionButtons.forEach(button=>button.setAttribute('aria-pressed',String(button===resolution)));
+    dockButtons.forEach(button=>button.setAttribute('aria-pressed',String(button===dock)));
     frame.querySelectorAll('.outgoing').forEach(el=>el.remove());
     current.removeAttribute('id');
     current.classList.add('outgoing');
@@ -138,15 +162,14 @@ document.querySelectorAll('[data-shot]').forEach(button=>{
     next.id='resolution-image';
     next.width=next.naturalWidth;next.height=next.naturalHeight;
     frame.append(next);
-    const [w,h]=button.dataset.shot.match(/(\d+)x(\d+)/).slice(1);
+    const [w,h]=resolution.dataset.shot.match(/(\d+)x(\d+)/).slice(1);
     frame.style.aspectRatio=w+'/'+h;
-    caption.textContent=button.textContent.replace('×',' × ');
+    caption.textContent=resolution.textContent.replace('×',' × ');
     if(matchMedia('(prefers-reduced-motion: reduce)').matches||!next.animate){current.remove();return}
     next.animate([{opacity:0,transform:'scale(.985)'},{opacity:1,transform:'scale(1)'}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'});
     const fade=current.animate([{opacity:1},{opacity:0}],{duration:400,easing:'ease'});
     fade.finished.then(()=>current.remove(),()=>current.remove());
-  });
-});
+}
 
 // Map screenshots are read directly from the current DroidCar branch.
 const mapFrame=document.getElementById('map-frame');
