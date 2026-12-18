@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T05:14:14.424257+00:00",
+  "fetchedAt": "2026-12-18T12:37:25.674360+00:00",
   "repos": [
     {
       "name": ".github",
@@ -258,19 +258,19 @@
       "name": "DroidCar",
       "description": "DroidCar allows Android phones to connect to CarPlay Head-unit, just like an iPhone, without root.",
       "html_url": "https://github.com/ezn24/DroidCar",
-      "pushed_at": "2026-12-17T17:42:55Z",
+      "pushed_at": "2026-12-18T07:25:54Z",
       "language": "Kotlin",
       "fork": false,
-      "stargazers_count": 28,
+      "stargazers_count": 29,
       "forks_count": 4,
       "archived": false,
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-12-17T17:40:26Z",
-        "sha": "24cf928324db5055f2f869004ba47cdc47073e3d"
+        "date": "2026-12-18T07:25:47Z",
+        "sha": "caa1f24b2b6ed33561ea6764617ccd9bde63d803"
       },
-      "activityScannedAtPush": "2026-12-17T17:42:55Z"
+      "activityScannedAtPush": "2026-12-18T07:25:54Z"
     },
     {
       "name": "epic-free-games-claim",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-17T22:01:27Z",
+      "pushed_at": "2026-12-18T07:52:58Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,
@@ -441,7 +441,7 @@
       "name": "immich-geodata-zh_HK",
       "description": "為 Immich 提供繁体中文反向地理編碼支援，將照片拍攝地點轉換為熟悉的繁体中文名稱，並支援通過中文地名搜索照片",
       "html_url": "https://github.com/ezn24/immich-geodata-zh_HK",
-      "pushed_at": "2026-12-11T19:03:01Z",
+      "pushed_at": "2026-12-18T09:11:45Z",
       "language": "Python",
       "fork": false,
       "stargazers_count": 1,
@@ -453,13 +453,13 @@
         "date": "2026-10-20T15:25:58Z",
         "sha": "d69c1c2d05945f2d2525e7e7d5639083a86324a6"
       },
-      "activityScannedAtPush": "2026-12-11T19:03:01Z"
+      "activityScannedAtPush": "2026-12-18T09:11:45Z"
     },
     {
       "name": "immich-geodata-zh_TW",
       "description": "為 Immich 提供繁体中文反向地理編碼支援，將照片拍攝地點轉換為熟悉的繁体中文名稱，並支援通過中文地名搜索照片",
       "html_url": "https://github.com/ezn24/immich-geodata-zh_TW",
-      "pushed_at": "2026-12-11T19:16:58Z",
+      "pushed_at": "2026-12-18T09:25:56Z",
       "language": "Python",
       "fork": true,
       "stargazers_count": 0,
@@ -471,7 +471,7 @@
         "date": "2026-10-20T15:26:18Z",
         "sha": "06873d7d12ff945278ad6b82ea926b064bf597ea"
       },
-      "activityScannedAtPush": "2026-12-11T19:16:58Z"
+      "activityScannedAtPush": "2026-12-18T09:25:56Z"
     },
     {
       "name": "Instagram-reels-download-docker",
