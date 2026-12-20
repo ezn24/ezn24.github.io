@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T17:16:36.605973+00:00",
+  "fetchedAt": "2026-12-20T21:31:26.739684+00:00",
   "repos": [
     {
       "name": ".github",
@@ -262,7 +262,7 @@
       "language": "Kotlin",
       "fork": false,
       "stargazers_count": 36,
-      "forks_count": 5,
+      "forks_count": 6,
       "archived": false,
       "disabled": false,
       "private": false,
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-20T12:06:34Z",
+      "pushed_at": "2026-12-20T17:17:33Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,
@@ -507,7 +507,7 @@
       "name": "Language-Selector-Neo",
       "description": "Language Selector Neo, allows users select individual app languages (Android 13+)",
       "html_url": "https://github.com/ezn24/Language-Selector-Neo",
-      "pushed_at": "2026-12-06T21:10:23Z",
+      "pushed_at": "2026-12-20T21:10:59Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 16,
@@ -519,7 +519,7 @@
         "date": "2026-12-03T12:35:22Z",
         "sha": "7c823f50b0f1e1da5017ad34b32fde8fb84962d5"
       },
-      "activityScannedAtPush": "2026-12-06T21:10:23Z"
+      "activityScannedAtPush": "2026-12-20T21:10:59Z"
     },
     {
       "name": "livebridge",
