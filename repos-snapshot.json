@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T13:11:45.914309+00:00",
+  "fetchedAt": "2026-12-27T22:13:55.680795+00:00",
   "repos": [
     {
       "name": ".github",
@@ -258,7 +258,7 @@
       "name": "DroidCar",
       "description": "DroidCar allows Android phones to connect to CarPlay Head-unit, just like an iPhone, without root.",
       "html_url": "https://github.com/ezn24/DroidCar",
-      "pushed_at": "2026-12-25T05:33:20Z",
+      "pushed_at": "2026-12-27T18:35:08Z",
       "language": "Kotlin",
       "fork": false,
       "stargazers_count": 48,
@@ -267,10 +267,10 @@
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-12-25T05:19:45Z",
-        "sha": "a883854bd2fa125d32a2e514b057dc09b9fb792c"
+        "date": "2026-12-27T18:34:40Z",
+        "sha": "dd100c2b2fe2cb8232a2216c6f6c707c5d4b7b19"
       },
-      "activityScannedAtPush": "2026-12-25T05:33:20Z"
+      "activityScannedAtPush": "2026-12-27T18:35:08Z"
     },
     {
       "name": "epic-free-games-claim",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-27T05:42:02Z",
+      "pushed_at": "2026-12-27T19:11:55Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,
@@ -507,7 +507,7 @@
       "name": "Language-Selector-Neo",
       "description": "Language Selector Neo, allows users select individual app languages (Android 13+)",
       "html_url": "https://github.com/ezn24/Language-Selector-Neo",
-      "pushed_at": "2026-12-22T12:58:23Z",
+      "pushed_at": "2026-12-27T21:08:51Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 16,
@@ -519,7 +519,7 @@
         "date": "2026-12-22T12:58:18Z",
         "sha": "6af9d6545a7b0844745121a8dd744a0a38c71b44"
       },
-      "activityScannedAtPush": "2026-12-22T12:58:23Z"
+      "activityScannedAtPush": "2026-12-27T21:08:51Z"
     },
     {
       "name": "livebridge",
