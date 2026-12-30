@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:17:54.250877+00:00",
+  "fetchedAt": "2026-12-30T19:28:46.447623+00:00",
   "repos": [
     {
       "name": ".github",
@@ -258,19 +258,19 @@
       "name": "DroidCar",
       "description": "DroidCar allows Android phones to connect to CarPlay Head-unit, just like an iPhone, without root.",
       "html_url": "https://github.com/ezn24/DroidCar",
-      "pushed_at": "2026-12-28T07:35:37Z",
+      "pushed_at": "2026-12-30T09:42:56Z",
       "language": "Kotlin",
       "fork": false,
-      "stargazers_count": 52,
+      "stargazers_count": 53,
       "forks_count": 11,
       "archived": false,
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-12-28T06:58:19Z",
-        "sha": "fc30738f4b76ce3207f2c989876b8dd93e3910a9"
+        "date": "2026-12-30T09:40:08Z",
+        "sha": "44d57f98743db0b4a195bc1341e6a570f50a86b7"
       },
-      "activityScannedAtPush": "2026-12-28T07:35:37Z"
+      "activityScannedAtPush": "2026-12-30T09:42:56Z"
     },
     {
       "name": "epic-free-games-claim",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-29T19:56:50Z",
+      "pushed_at": "2026-12-30T19:12:24Z",
       "language": "JavaScript",
       "fork": false,
       "stargazers_count": 0,

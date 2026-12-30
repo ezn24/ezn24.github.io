@@ -12,7 +12,7 @@
       "personalCount": 36,
       "personalTotal": 878,
       "personalPercent": 4.100227790432802,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -31,7 +31,7 @@
       "personalPercent": 2.380952380952381,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/auto-dark-mode/app/zh_Hant/",
@@ -47,7 +47,7 @@
       "personalPercent": 3.951367781155015,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "name": "Catima — Android",
@@ -60,7 +60,7 @@
       "personalCount": 88,
       "personalTotal": 361,
       "personalPercent": 24.37673130193906,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -79,7 +79,7 @@
       "personalPercent": 14.857142857142858,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/copy-sms-code-otp-helper/app-ui/zh_Hant/",
@@ -95,7 +95,7 @@
       "personalPercent": 0.0,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/echo/app/zh_Hant/",
@@ -111,7 +111,7 @@
       "personalPercent": 20.50561797752809,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "name": "FossWallet — app",
@@ -124,7 +124,7 @@
       "personalCount": 139,
       "personalTotal": 186,
       "personalPercent": 74.73118279569893,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -143,7 +143,7 @@
       "personalPercent": 10.0,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/immich/immich/zh_Hant/",
@@ -159,7 +159,7 @@
       "personalPercent": 0.040666937779585195,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/maintainerr/app/zh_Hant/",
@@ -175,7 +175,7 @@
       "personalPercent": 3.6458333333333335,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "name": "MedTimer — MedTimer app",
@@ -188,7 +188,7 @@
       "personalCount": 195,
       "personalTotal": 408,
       "personalPercent": 47.794117647058826,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-with-git-history",
       "language": "zh_Hant",
@@ -210,20 +210,20 @@
       "personalPercent": 100.0,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "name": "ntfy — Android app",
       "api": "https://hosted.weblate.org/api/translations/ntfy/android/zh_Hant/",
       "url": "https://hosted.weblate.org/projects/ntfy/android/zh_Hant/",
-      "total": 494,
-      "translated": 484,
+      "total": 489,
+      "translated": 479,
       "percent": 97.9,
       "personalApi": "https://hosted.weblate.org/api/translations/ntfy/android/zh_Hant/units/?q=state%3A%3E%3Dtranslated+AND+changed_by%3Aezn24&page_size=1",
       "personalCount": 158,
-      "personalTotal": 494,
-      "personalPercent": 31.983805668016196,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalTotal": 489,
+      "personalPercent": 32.31083844580777,
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -239,7 +239,7 @@
       "personalCount": 66,
       "personalTotal": 470,
       "personalPercent": 14.042553191489361,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-with-git-history",
       "language": "zh_Hant",
@@ -261,7 +261,7 @@
       "personalPercent": 96.31901840490798,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-with-git-history",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalApiCount": 156,
       "personalHistoryRecovered": 1,
       "personalEvidenceUrl": "https://github.com/bmaroti9/Overmorrow/commits?author=ezn24"
@@ -280,7 +280,7 @@
       "personalPercent": 23.312883435582823,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/quik/emoji-reaction-regex/zh_Hant/",
@@ -296,7 +296,7 @@
       "personalPercent": 100.0,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/quik/short-description/zh_Hant/",
@@ -312,7 +312,7 @@
       "personalPercent": 100.0,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/quik/strings/zh_Hant/",
@@ -328,7 +328,7 @@
       "personalPercent": 24.59893048128342,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/shizucallrecorder/shizucallrecorder/zh_Hant/",
@@ -344,7 +344,7 @@
       "personalPercent": 69.6969696969697,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "api": "https://hosted.weblate.org/api/translations/tomato/store-descriptions/zh_Hant/",
@@ -360,7 +360,7 @@
       "personalPercent": 5.2631578947368425,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     },
     {
       "name": "Tomato — Strings",
@@ -373,7 +373,7 @@
       "personalCount": 38,
       "personalTotal": 165,
       "personalPercent": 23.03030303030303,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -389,7 +389,7 @@
       "personalCount": 808,
       "personalTotal": 1066,
       "personalPercent": 75.79737335834896,
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00",
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00",
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
       "language": "zh_Hant"
@@ -408,7 +408,7 @@
       "personalPercent": 33.88429752066116,
       "personalStatus": "available",
       "personalMetric": "share-of-current-strings-ever-edited",
-      "personalCheckedAt": "2026-12-30T06:17:54.317781+00:00"
+      "personalCheckedAt": "2026-12-30T19:28:46.500681+00:00"
     }
   ],
   "crowdin": [
@@ -421,19 +421,19 @@
       "rootIds": [
         11
       ],
-      "total": 15575,
+      "total": 15609,
       "translated": 15575,
       "approvedWords": 3428,
-      "percent": 100.0,
-      "approved": 22.009630818619584,
+      "percent": 99.78217694919597,
+      "approved": 21.961688769299762,
       "personalStatus": "available",
       "personalPercent": 27.725342142520056,
       "personalCount": 1175,
       "personalTotal": 4238,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:16.933159+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:04.438397+00:00",
       "personalAllLanguagesCount": 1175,
-      "personalLanguageAuditAt": "2026-12-30T06:18:26.622773+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:11.379945+00:00"
     },
     {
       "name": "Bitwarden — Desktop",
@@ -445,19 +445,19 @@
         49,
         83
       ],
-      "total": 13028,
-      "translated": 13028,
+      "total": 13062,
+      "translated": 13057,
       "approvedWords": 2184,
-      "percent": 100.0,
-      "approved": 16.763893153208475,
+      "percent": 99.96172102281427,
+      "approved": 16.720257234726688,
       "personalStatus": "available",
-      "personalPercent": 38.0272952853598,
+      "personalPercent": 37.991942981097,
       "personalCount": 1226,
-      "personalTotal": 3224,
+      "personalTotal": 3227,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:16.773753+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:02.182738+00:00",
       "personalAllLanguagesCount": 1226,
-      "personalLanguageAuditAt": "2026-12-30T06:18:24.211560+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:09.107028+00:00"
     },
     {
       "name": "Bitwarden — Mobile",
@@ -480,9 +480,9 @@
       "personalCount": 1204,
       "personalTotal": 4640,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:19.049233+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:02.133223+00:00",
       "personalAllLanguagesCount": 1204,
-      "personalLanguageAuditAt": "2026-12-30T06:18:26.515841+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:09.087838+00:00"
     },
     {
       "name": "Bitwarden — Web",
@@ -493,19 +493,19 @@
       "rootIds": [
         54
       ],
-      "total": 36175,
+      "total": 36208,
       "translated": 36175,
       "approvedWords": 9066,
-      "percent": 100.0,
-      "approved": 25.061506565307532,
+      "percent": 99.90885992045956,
+      "approved": 25.03866548828988,
       "personalStatus": "available",
       "personalPercent": 44.94328358208955,
       "personalCount": 3764,
       "personalTotal": 8375,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:27.199362+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:11.877802+00:00",
       "personalAllLanguagesCount": 3764,
-      "personalLanguageAuditAt": "2026-12-30T06:18:36.790724+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:18.686833+00:00"
     },
     {
       "name": "Canta",
@@ -526,9 +526,9 @@
       "personalCount": 68,
       "personalTotal": 325,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:29.547127+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:11.754618+00:00",
       "personalAllLanguagesCount": 68,
-      "personalLanguageAuditAt": "2026-12-30T06:18:32.698217+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:14.363332+00:00"
     },
     {
       "name": "CAPod",
@@ -554,9 +554,9 @@
       "personalCount": 124,
       "personalTotal": 1292,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:29.592287+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:14.037823+00:00",
       "personalAllLanguagesCount": 124,
-      "personalLanguageAuditAt": "2026-12-30T06:18:34.840592+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:18.761139+00:00"
     },
     {
       "name": "Disco Launcher",
@@ -581,9 +581,9 @@
       "personalCount": 197,
       "personalTotal": 197,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:35.683304+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:16.988000+00:00",
       "personalAllLanguagesCount": 197,
-      "personalLanguageAuditAt": "2026-12-30T06:18:38.675946+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:19.591767+00:00"
     },
     {
       "name": "GitNex",
@@ -604,9 +604,9 @@
       "personalCount": 813,
       "personalTotal": 1298,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:37.851952+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:21.283830+00:00",
       "personalAllLanguagesCount": 813,
-      "personalLanguageAuditAt": "2026-12-30T06:18:40.880497+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:23.934303+00:00"
     },
     {
       "name": "jtx Board",
@@ -627,9 +627,9 @@
       "personalCount": 452,
       "personalTotal": 1042,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:39.752855+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:21.379846+00:00",
       "personalAllLanguagesCount": 452,
-      "personalLanguageAuditAt": "2026-12-30T06:18:42.699511+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:24.039199+00:00"
     },
     {
       "name": "LabNex",
@@ -650,9 +650,9 @@
       "personalCount": 623,
       "personalTotal": 623,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:41.662305+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:22.236333+00:00",
       "personalAllLanguagesCount": 623,
-      "personalLanguageAuditAt": "2026-12-30T06:18:44.580505+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:24.826075+00:00"
     },
     {
       "name": "Playnite",
@@ -673,9 +673,9 @@
       "personalCount": 1,
       "personalTotal": 1575,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:43.805775+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:26.512942+00:00",
       "personalAllLanguagesCount": 1,
-      "personalLanguageAuditAt": "2026-12-30T06:18:49.022527+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:31.209377+00:00"
     },
     {
       "name": "Streamyfin",
@@ -689,19 +689,19 @@
         17,
         19
       ],
-      "total": 13282,
-      "translated": 12782,
-      "approvedWords": 7389,
-      "percent": 96.23550670079807,
-      "approved": 55.631681975606085,
+      "total": 13350,
+      "translated": 12811,
+      "approvedWords": 7334,
+      "percent": 95.9625468164794,
+      "approved": 54.93632958801498,
       "personalStatus": "available",
-      "personalPercent": 26.819448745741717,
+      "personalPercent": 26.802847415660786,
       "personalCount": 866,
-      "personalTotal": 3229,
+      "personalTotal": 3231,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:47.909038+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:26.612427+00:00",
       "personalAllLanguagesCount": 866,
-      "personalLanguageAuditAt": "2026-12-30T06:18:53.030595+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:31.341104+00:00"
     },
     {
       "name": "Tacit Dynamics",
@@ -722,9 +722,9 @@
       "personalCount": 135,
       "personalTotal": 3880,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:49.832135+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:29.506461+00:00",
       "personalAllLanguagesCount": 135,
-      "personalLanguageAuditAt": "2026-12-30T06:18:55.052307+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:36.349322+00:00"
     },
     {
       "name": "WeatherMaster",
@@ -746,14 +746,14 @@
       "personalCount": 391,
       "personalTotal": 1486,
       "personalMetric": "share-of-reported-translation-activity",
-      "personalCheckedAt": "2026-12-30T06:18:51.979528+00:00",
+      "personalCheckedAt": "2026-12-30T19:29:33.828568+00:00",
       "personalAllLanguagesCount": 391,
-      "personalLanguageAuditAt": "2026-12-30T06:18:57.212944+00:00"
+      "personalLanguageAuditAt": "2026-12-30T19:29:38.514717+00:00"
     }
   ],
-  "crowdinCheckedAt": "2026-12-30T06:18:11.578134+00:00",
-  "weblateCheckedAt": "2026-12-30T06:18:10.027363+00:00",
+  "crowdinCheckedAt": "2026-12-30T19:28:59.426389+00:00",
+  "weblateCheckedAt": "2026-12-30T19:28:58.805012+00:00",
   "personalMetric": "translated-current-strings-touched-by-user / total-current-strings",
   "personalUsername": "ezn24",
-  "weblateDiscoveryAt": "2026-12-30T06:17:54.317781+00:00"
+  "weblateDiscoveryAt": "2026-12-30T19:28:46.500681+00:00"
 }
