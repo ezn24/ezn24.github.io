@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T14:34:42.054206+00:00",
+  "fetchedAt": "2026-12-31T22:21:19.652130+00:00",
   "repos": [
     {
       "name": ".github",
       "description": null,
       "html_url": "https://github.com/ezn24/.github",
-      "pushed_at": "2026-12-31T08:32:16Z",
+      "pushed_at": "2026-12-31T22:13:30Z",
       "language": "Python",
       "fork": false,
       "stargazers_count": 0,
@@ -321,8 +321,8 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-31T08:17:50Z",
-      "language": "JavaScript",
+      "pushed_at": "2026-12-31T22:21:10Z",
+      "language": "HTML",
       "fork": false,
       "stargazers_count": 0,
       "forks_count": 0,
