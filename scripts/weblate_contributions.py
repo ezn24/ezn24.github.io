@@ -29,6 +29,11 @@ def request(url):
             if attempt:
                 raise
 
+def shape(data):
+    if not isinstance(data, dict):
+        return type(data).__name__
+    return {key: sorted(value) if isinstance(value, dict) else type(value).__name__ for key, value in data.items()}
+
 def api(url):
     return json.loads(request(url))
 
@@ -87,6 +92,7 @@ def refresh_weblate(previous, checked_at):
         rows = previous
 
     def refresh(row):
+        data = None
         try:
             data = api(row['api'])
             component = data['component']
@@ -131,7 +137,9 @@ def refresh_weblate(previous, checked_at):
             return updated
         except Exception as error:
             print('::warning::Retaining Weblate snapshot for ' + row['api'] + ': ' + type(error).__name__
-                  + (f' {error.code}' if isinstance(error, urllib.error.HTTPError) else ''))
+                  + (f' {error.code}' if isinstance(error, urllib.error.HTTPError) else '')
+                  # Field names only, so an upstream format change is obvious in the log.
+                  + (f' {error}; fields received: {shape(data)}' if isinstance(error, KeyError) else ''))
             # Retry newly discovered translations on the next run even if stats fail.
             return dict(row, name=row.get('name') or ' / '.join(urllib.parse.unquote(row['api']).split('/')[-4:-1]))
 
