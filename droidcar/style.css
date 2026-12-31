@@ -17,3 +17,21 @@ html{scroll-padding-top:76px}body{font-family:Inter,"Noto Sans TC","PingFang TC"
 .protocol-section{margin:0 0 70px}.protocol-section>p{color:var(--muted);max-width:800px}.protocol-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);margin:24px 0 18px}.protocol-grid article{padding:22px;border-right:1px solid var(--line)}.protocol-grid article:last-child{border:0}.protocol-grid h4{font:620 20px/1.35 Archivo,Inter,sans-serif;margin:10px 0}.protocol-grid p{color:var(--muted);font-size:14px;margin:0}.protocol-status{font:11px 'Geist Mono',monospace;color:var(--muted);text-transform:uppercase}.protocol-status.available{color:var(--accent)}.protocol-section .text-link{font-size:13px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}@media(max-width:900px){.protocol-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.protocol-grid article:nth-child(2){border-right:0}.protocol-grid article:nth-child(-n+2){border-bottom:1px solid var(--line)}}@media(max-width:560px){.protocol-grid{grid-template-columns:1fr}.protocol-grid article{border-right:0;border-bottom:1px solid var(--line)}}
 
 .map-showcase{margin-top:70px}.map-showcase>p{color:var(--muted);max-width:800px}.map-options{margin-bottom:20px}.map-preview{margin:0}.map-preview figcaption{font-size:12px;color:var(--muted);padding-top:10px}.map-frame{position:relative;aspect-ratio:1920/720;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--surface);transition:aspect-ratio .52s cubic-bezier(.2,.85,.25,1)}.map-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.map-frame .outgoing{z-index:1;pointer-events:none}@media(prefers-reduced-motion:reduce){.map-frame{transition:none}}
+
+/* Homepage layout language: page frame, numbered section bars, wide display type, square frames. */
+.product-main{max-width:1440px;margin-inline:42px;border-inline:1px solid var(--line)}
+.has-scroll-instrument .product-main{margin-inline:42px 60px}
+.product-main .wrap{width:calc(100% - 64px)}
+.section-label{position:sticky;top:56px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;padding:17px 0;background:var(--bg);border-bottom:1px solid var(--line);color:var(--muted);font:10px/1.5 "Geist Mono",monospace;letter-spacing:1.6px;text-transform:uppercase}
+.section-label b{color:var(--accent);font-weight:400;margin-right:9px}
+.eyebrow{font:10px/1.8 "Geist Mono",monospace;letter-spacing:2px}
+.section{padding-top:0}
+h2{font-stretch:118%;margin-top:56px}
+h3,.protocol-grid h4,.feature-grid h4{font-family:Archivo,"Noto Sans TC",sans-serif;font-stretch:118%;font-weight:620}
+h2 em{font:inherit;font-stretch:118%;color:transparent;-webkit-text-stroke:1.6px var(--accent);paint-order:stroke fill}
+.hero{position:relative}
+.hero:before,.hero:after{content:"+";position:absolute;top:22px;font:18px monospace;color:var(--muted)}.hero:before{left:-38px}.hero:after{right:-38px}
+.dashboard img,.display-preview img,.gemini img,.resolution-frame,.map-frame{border-radius:0}
+@media(min-width:1524px){.product-main,.has-scroll-instrument .product-main{margin-inline:auto}}
+@media(max-width:1023px){.product-main,.has-scroll-instrument .product-main{margin-inline:22px}}
+@media(max-width:600px){.product-main,.has-scroll-instrument .product-main{margin-inline:14px}.product-main .wrap{width:calc(100% - 36px)}.section-label{font-size:8px;letter-spacing:.5px}h2{margin-top:34px}.hero:before{left:-24px}.hero:after{right:-24px}}

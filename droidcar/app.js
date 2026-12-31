@@ -79,7 +79,7 @@ system:['跟隨系統','跟随系统','System'],light:['淺色','浅色','Light'
 tagline:["讓 Android 手機像 iPhone 一樣連上車機。","让 Android 手机像 iPhone 一样连上车机。","Connect your Android phone to your car like an iPhone."],
 intro:["透過無線 CarPlay 直接連接相容車機，無須轉接盒、改裝車機或 Root，只需要 Shizuku。CarLife、ICCOA CarLink 與 Android Auto 為實驗性支援。","通过无线 CarPlay 直接连接兼容车机，无需转接盒、改装车机或 Root，只需要 Shizuku。CarLife、ICCOA CarLink 与 Android Auto 为实验性支持。","Connect directly to a compatible wireless CarPlay head unit with no adapter, car modifications or root; only Shizuku is required. CarLife, ICCOA CarLink and Android Auto are experimental."],
 download:['下載最新版','下载最新版','Download latest'],source:['查看原始碼','查看源代码','View source'],actual:['實際車機介面','实际车机界面','Actual head-unit interface'],
-experienceTitle:['為車載介面而設計。','为车载界面而设计。','Designed for your dashboard.'],
+experienceTitle:['為車載介面','为车载界面','Designed for '],experienceTitleEm:['而設計。','而设计。','your dashboard.'],
 dashboardTitle:['地圖與音樂，並排呈現。','地图与音乐，并排呈现。','Maps and music, side by side.'],
 dashboardText:["可直接拖曳、縮放地圖，並從主畫面切換至應用程式頁面。Dock 的媒體卡可顯示播放資訊及調整媒體與導航音量，也可設定預設音樂 App。","可直接拖动、缩放地图，并从主界面切换至应用页面。Dock 的媒体卡可显示播放信息并调节媒体与导航音量，也可设置默认音乐 App。","Pan and zoom the map, then swipe to your apps. The Dock’s media card shows what’s playing and lets you adjust media and navigation volume. You can also choose a default music app."],
 layoutTitle:['適應不同車機尺寸。','适应不同车机尺寸。','Adapt to your display.'],
@@ -92,7 +92,7 @@ notifications:['通知橫幅、輔助圓點與最近使用的應用程式','通�
 automation:['連線／斷線 Intent 自動化','连接／断开 Intent 自动化','Connect/disconnect Intent automation'],
 geminiTitle:['Gemini 車機整合','Gemini 车机集成','Gemini on the head unit'],
 geminiText:["實驗性功能，可在車機顯示 Gemini 介面並回應觸控。說出「OK Google」後，Gemini 會改用車機麥克風重新開啟，請等藍色圖示出現再說話；圖示會顯示等待、聆聽、處理與回答等狀態。","实验性功能，可在车机显示 Gemini 界面并响应触控。说出“OK Google”后，Gemini 会改用车机麦克风重新打开，请等蓝色图标出现再说话；图标会显示等待、聆听、处理与回答等状态。","Experimental support for showing the Gemini interface on the head unit with touch input. After “OK Google”, Gemini reopens on the car's microphone; wait for the blue icon before speaking. Icons show when it is waiting, listening, working or answering."],
-setupTitle:['準備好，開始連線。','准备好，开始连接。','Get ready to connect.'],
+setupTitle:['準備好，','准备好，','Get ready '],setupTitleEm:['開始連線。','开始连接。','to connect.'],
 reqAndroid:['Android 手機；強制橫向需要 Android 14+。','Android 手机；强制横屏需要 Android 14+。','Android phone; force landscape requires Android 14+.'],
 reqShizuku:["安裝、啟動並授權 Shizuku，無須 Root；已使用 Sui 的 Root 裝置亦支援。","安装、启动并授权 Shizuku，无需 Root；已使用 Sui 的 Root 设备也支持。","Install, start and authorize Shizuku without root. Rooted devices already using Sui are also supported."],
 shizukuLink:['Shizuku 官方網站','Shizuku 官方网站','Shizuku website'],
@@ -105,7 +105,7 @@ step4:["連線後可在手機的「車機 → 儀表板 → 地圖與媒體比�
 safetyTitle:['使用前請注意','使用前请注意','Before you use it'],
 safety:['請在停車時連線與調整設定。行駛途中可能斷線，請保留原廠導航作為備援。','请在停车时连接与调整设置。行驶途中可能断线，请保留原厂导航作为备用。','Connect and change settings while parked. The connection may drop while driving; keep factory navigation as a backup.'],
 unofficial:['本專案與 Apple 或車廠無隸屬關係，未獲授權或認證，並非 MFi 產品。CarPlay 為 Apple 商標，僅用於說明相容性。','本项目与 Apple 或车厂无隶属关系，未获授权或认证，并非 MFi 产品。CarPlay 为 Apple 商标，仅用于说明兼容性。','This independent project is not affiliated with Apple or any car manufacturer, is not authorized or certified, and is not an MFi product. CarPlay is an Apple trademark used to describe compatibility.'],
-disclaimer:['完整免責聲明','完整免责声明','Full disclaimer'],downloadTitle:['下載 DroidCar。','下载 DroidCar。','Download DroidCar.'],
+disclaimer:['完整免責聲明','完整免责声明','Full disclaimer'],downloadTitle:['下載 ','下载 ','Download '],downloadTitleEm:['DroidCar。','DroidCar。','DroidCar.'],
 signed:['正式簽名 APK','正式签名 APK','Signed release APK'],details:['版本資訊','版本信息','Release information'],releases:['所有版本','所有版本','All releases'],issues:['問題回報','问题反馈','Report an issue'],credits:["源自 CarDeck，經大幅改寫 · GPL-3.0 授權","源自 CarDeck，经过大幅改写 · GPL-3.0 授权","Originally forked from CarDeck, substantially rewritten · GPL-3.0 license"]
 };
 const get=(key,fallback)=>{try{return localStorage.getItem(key)||fallback}catch{return fallback}};
