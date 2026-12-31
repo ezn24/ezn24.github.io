@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:51:25.772596+00:00",
+  "fetchedAt": "2026-12-31T23:34:04.559546+00:00",
   "repos": [
     {
       "name": ".github",
@@ -18,7 +18,7 @@
       "name": "animeko-ads-clean",
       "description": "Animeko 去廣告版",
       "html_url": "https://github.com/ezn24/animeko-ads-clean",
-      "pushed_at": "2026-11-19T10:03:35Z",
+      "pushed_at": "2026-12-31T23:08:03Z",
       "language": "Python",
       "fork": true,
       "stargazers_count": 1,
@@ -30,7 +30,7 @@
         "date": "2026-10-14T19:40:16Z",
         "sha": "2a69970b7229f64996031c7654124341cbd67873"
       },
-      "activityScannedAtPush": "2026-11-19T10:03:35Z"
+      "activityScannedAtPush": "2026-12-31T23:08:03Z"
     },
     {
       "name": "Anywhere-",
@@ -321,7 +321,7 @@
       "name": "ezn24.github.io",
       "description": null,
       "html_url": "https://github.com/ezn24/ezn24.github.io",
-      "pushed_at": "2026-12-31T22:48:19Z",
+      "pushed_at": "2026-12-31T22:52:28Z",
       "language": "HTML",
       "fork": false,
       "stargazers_count": 0,
@@ -334,7 +334,7 @@
       "name": "fcitx5-android",
       "description": "Fcitx5 input method framework and engines ported to Android",
       "html_url": "https://github.com/ezn24/fcitx5-android",
-      "pushed_at": "2026-12-31T05:49:59Z",
+      "pushed_at": "2026-12-31T23:28:08Z",
       "language": "Kotlin",
       "fork": true,
       "stargazers_count": 0,
@@ -343,10 +343,10 @@
       "disabled": false,
       "private": false,
       "authoredCommit": {
-        "date": "2026-12-07T01:31:32Z",
-        "sha": "b55ab5510dc7612a7bd285efc69ebb6206e01676"
+        "date": "2026-12-31T23:11:27Z",
+        "sha": "a9fae17834bcd514da5e43d849354e547e6c8ce3"
       },
-      "activityScannedAtPush": "2026-12-31T05:49:59Z"
+      "activityScannedAtPush": "2026-12-31T23:28:08Z"
     },
     {
       "name": "gallery-zh_TW",
