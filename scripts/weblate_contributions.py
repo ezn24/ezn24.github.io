@@ -29,11 +29,6 @@ def request(url):
             if attempt:
                 raise
 
-def shape(data):
-    if not isinstance(data, dict):
-        return type(data).__name__
-    return {key: sorted(value) if isinstance(value, dict) else type(value).__name__ for key, value in data.items()}
-
 def api(url):
     return json.loads(request(url))
 
@@ -62,18 +57,23 @@ def discover(previous, checked_at=None):
         url = data['next']
     return list(rows.values())
 
-def all_units(endpoint):
-    url = endpoint + 'units/?page_size=1000'
-    result = []
+def all_units(endpoint, query=None):
+    """Every matching unit. Weblate no longer sends a total for unit lists, so pages are walked."""
+    params = {'page_size': 1000}
+    if query:
+        params['q'] = query
+    url = endpoint + 'units/?' + urllib.parse.urlencode(params)
+    result = {}
     seen = set()
     while url:
         if url in seen or not url.startswith(endpoint + 'units/'):
             raise ValueError('Invalid units pagination')
         seen.add(url)
         data = api(url)
-        result.extend(data['results'])
+        result.update((unit['id'], unit) for unit in data['results'])
+        # A missing "next" must fail loudly: it would otherwise undercount.
         url = data['next']
-    return result
+    return list(result.values())
 
 def reconcile(units, historical_contexts, changed_contexts):
     """Count each currently translated unit once, even when both sources match."""
@@ -92,7 +92,6 @@ def refresh_weblate(previous, checked_at):
         rows = previous
 
     def refresh(row):
-        data = None
         try:
             data = api(row['api'])
             component = data['component']
@@ -104,10 +103,10 @@ def refresh_weblate(previous, checked_at):
             row = dict(row, name=name, language=language, percent=data['translated_percent'],
                        translated=data['translated'], total=data['total'])
             history = evidence.get(row['api'])
-            query = urllib.parse.urlencode({'q': QUERY, 'page_size': 1000 if history else 1})
-            personal_api = row['api'] + 'units/?' + query
-            personal_data = api(personal_api)
-            count = personal_data['count']
+            # Kept small because the website may open this address in the browser.
+            personal_api = row['api'] + 'units/?' + urllib.parse.urlencode({'q': QUERY, 'page_size': 1})
+            personal_units = all_units(row['api'], QUERY)
+            count = len(personal_units)
             total = data['total']
             metric = 'share-of-current-strings-ever-edited'
             extra = {}
@@ -117,9 +116,7 @@ def refresh_weblate(previous, checked_at):
                 units = all_units(row['api'])
                 if len(units) != total:
                     raise ValueError('Incomplete current translation units')
-                if personal_data['next']:
-                    raise ValueError('Incomplete current personal units')
-                contexts = {unit['context'] for unit in personal_data['results']}
+                contexts = {unit['context'] for unit in personal_units}
                 matched = reconcile(units, history['contexts'], contexts)
                 extra = {'personalApiCount': count,
                          'personalHistoryRecovered': len(matched) - count,
@@ -138,8 +135,8 @@ def refresh_weblate(previous, checked_at):
         except Exception as error:
             print('::warning::Retaining Weblate snapshot for ' + row['api'] + ': ' + type(error).__name__
                   + (f' {error.code}' if isinstance(error, urllib.error.HTTPError) else '')
-                  # Field names only, so an upstream format change is obvious in the log.
-                  + (f' {error}; fields received: {shape(data)}' if isinstance(error, KeyError) else ''))
+                  # Name the field, so an upstream format change is obvious in the log.
+                  + (f' {error}' if isinstance(error, KeyError) else ''))
             # Retry newly discovered translations on the next run even if stats fail.
             return dict(row, name=row.get('name') or ' / '.join(urllib.parse.unquote(row['api']).split('/')[-4:-1]))
 
