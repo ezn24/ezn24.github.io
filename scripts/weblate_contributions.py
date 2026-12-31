@@ -2,6 +2,7 @@
 import concurrent.futures
 import datetime
 import json
+import os
 import re
 import urllib.error
 import urllib.parse
@@ -14,6 +15,10 @@ QUERY = 'state:>=translated AND changed_by:ezn24'
 
 def request(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'ezn24-profile-public-data'})
+    # Optional: anonymous API calls have a small daily allowance. Only ever sent to Weblate itself.
+    token = os.environ.get('WEBLATE_TOKEN', '').strip()
+    if token and url.startswith(HOST + '/api/'):
+        req.add_unredirected_header('Authorization', 'Token ' + token)
     for attempt in range(2):
         try:
             with urllib.request.urlopen(req, timeout=25) as response:
@@ -125,7 +130,8 @@ def refresh_weblate(previous, checked_at):
             print(f"Weblate {name}: own={count}, total={total}, share={100*count/total:.2f}%")
             return updated
         except Exception as error:
-            print('::warning::Retaining Weblate snapshot for ' + row['api'] + ': ' + type(error).__name__)
+            print('::warning::Retaining Weblate snapshot for ' + row['api'] + ': ' + type(error).__name__
+                  + (f' {error.code}' if isinstance(error, urllib.error.HTTPError) else ''))
             # Retry newly discovered translations on the next run even if stats fail.
             return dict(row, name=row.get('name') or ' / '.join(urllib.parse.unquote(row['api']).split('/')[-4:-1]))
 
@@ -135,4 +141,9 @@ def refresh_weblate(previous, checked_at):
     by_api = {row['api']: row for row in result if row is not None}
     for row in previous:
         by_api.setdefault(row['api'], row)
-    return sorted(by_api.values(), key=lambda row: row['name'].casefold()), checked_at
+    rows = sorted(by_api.values(), key=lambda row: row['name'].casefold())
+    fresh = sum(row.get('personalCheckedAt') == timestamp for row in rows)
+    print(f'Weblate statistics: {fresh}/{len(rows)} refreshed')
+    if fresh < len(rows):
+        print(f'::warning::Weblate refreshed only {fresh}/{len(rows)}; keeping the previous check time')
+    return rows, checked_at, bool(rows) and fresh == len(rows)

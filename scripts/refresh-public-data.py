@@ -40,9 +40,11 @@ def refresh(row):
 
 snapshot_path = ROOT / 'localization-progress.json'
 snapshot = json.loads(snapshot_path.read_text())
-snapshot['weblate'], snapshot['weblateDiscoveryAt'] = refresh_weblate(
+snapshot['weblate'], snapshot['weblateDiscoveryAt'], weblate_complete = refresh_weblate(
     snapshot['weblate'], snapshot.get('weblateDiscoveryAt') or snapshot['checkedAt'])
-snapshot['weblateCheckedAt'] = now()
+# The site shows this as the sync time, so it only moves when every row was really refreshed.
+if weblate_complete:
+    snapshot['weblateCheckedAt'] = now()
 for platform in ('crowdin',):
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         rows = list(pool.map(refresh, snapshot[platform]))

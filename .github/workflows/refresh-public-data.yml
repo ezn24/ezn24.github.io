@@ -29,6 +29,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CROWDIN_TOKEN: ${{ secrets.CROWDIN_TOKEN }}
+          WEBLATE_TOKEN: ${{ secrets.WEBLATE_TOKEN }}
         run: bash scripts/commit-public-data.sh
   request-pages-build:
     needs: refresh
