@@ -21,6 +21,19 @@ uiRows.push(
   ['我的最近提交','我的最近提交','My latest commit'],
   ['釘選、星數榜與最近提交各自排序，可重複顯示專案。最近提交依我在公開分支上署名的提交排序，每 6 小時排程更新。','置顶、星数榜与最近提交分别排序，可重复显示项目。最近提交按我在公开分支上署名的提交排序，每 6 小时定时更新。','Pinned, most-starred and recent projects are ranked independently and may overlap. Recent projects are sorted by commits I authored on public branches, with a refresh scheduled every 6 hours.']
 );
+uiRows.push(
+  ["主打專案", "主打项目", "FEATURED PROJECT"],
+  ["讓 Android 手機像 iPhone 一樣連上 CarPlay 車機，無須 Root。", "让 Android 手机像 iPhone 一样连上 CarPlay 车机，无需 Root。", "Connect an Android phone to a CarPlay head unit, just like an iPhone. No root needed."],
+  ["查看專頁", "查看专页", "View project"],
+  ["釘選", "置顶", "PINNED"],
+  ["最近提交", "最近提交", "RECENT"],
+  ["先列出 GitHub 釘選，再依我在公開分支上署名的最近提交補足，每個專案只出現一次。提交資料每 6 小時排程更新。", "先列出 GitHub 置顶，再按我在公开分支上署名的最近提交补足，每个项目只出现一次。提交数据每 6 小时定时更新。", "GitHub pins first, then my latest authored commits on public branches. Each project appears once. Commit data is refreshed on a 6-hour schedule."],
+  ["參與的翻譯項目", "参与的翻译项目", "Translation projects"],
+  ["Weblate 現存譯文中我參與的字串", "Weblate 现存译文中我参与的字串", "Current Weblate strings I worked on"],
+  ["Crowdin 歷年翻譯字串", "Crowdin 历年翻译字串", "Crowdin strings translated to date"],
+  ["顯示全部 # 項", "显示全部 # 项", "Show all #"],
+  ["只顯示前 5 項", "只显示前 5 项", "Show top 5"]
+);
 const uiDictionary=new Map(uiRows.map(row=>[row[0],row]));
 let languageMode='system';
 try{const saved=localStorage.getItem('ezn24-language');if(['system','zh-Hant','zh-Hans','en'].includes(saved))languageMode=saved}catch{}

@@ -3,7 +3,9 @@
 const ACCOUNT = 'ezn24';
 const CACHE_KEY = 'ezn24-repos-v1';
 const TTL = 5 * 60 * 1000;
-const excluded = new Set(['.github', 'Web', 'ezn24.github.io', 'ezn24']);
+const GRID_SIZE = 9;
+const TOP_TRANSLATIONS = 5;
+const excluded = new Set(['nhentai-downloader-web', '.github', 'Web', 'ezn24.github.io', 'ezn24']);
 const themeSelect = document.getElementById('theme');
 themeSelect.value = document.documentElement.dataset.theme;
 themeSelect.addEventListener('change', () => {
@@ -33,29 +35,29 @@ function setRepoStatus(text){lastRepoStatus=text;status.textContent=window.uiSta
 function renderRepos() {
   const eligible = repos.filter(r => !excluded.has(r.name) && !/gkd|gdk/i.test(r.name) && !r.archived && !r.disabled && !r.private && (filter === 'all' || (filter === 'fork' ? r.fork : !r.fork)));
   const byRecent=(a,b)=>(Date.parse(b.pushed_at)||0)-(Date.parse(a.pushed_at)||0);
-  const featured=pinnedNames.map(name=>eligible.find(r=>r.name===name)).filter(Boolean);
-  const starred=eligible.filter(r=>Number(r.stargazers_count)>0).sort((a,b)=>Number(b.stargazers_count)-Number(a.stargazers_count)||byRecent(a,b)).slice(0,3);
-  const recent = eligible.filter(r =>
-    Number.isFinite(Date.parse(authoredCommits.get(r.name)?.date))
-  ).sort((a, b) =>
-    Date.parse(authoredCommits.get(b.name).date) - Date.parse(authoredCommits.get(a.name).date)
-  ).slice(0, 6);
-  const list=[...featured,...starred,...recent];
+  const isFeatured=r=>r.name.toLowerCase()==='droidcar';
+  const main=repos.find(isFeatured);
+  document.getElementById('featured').hidden=!!main&&!eligible.some(isFeatured);
+  if(main)document.getElementById('featured-meta').textContent=`${main.language||'Kotlin'} · Android 12+ · ☆ ${Number(main.stargazers_count)||0} · ⑂ ${Number(main.forks_count)||0}`;
+  // One list, no repeats: pins first, then my latest commits fill the grid.
+  const rest=eligible.filter(r=>!isFeatured(r));
+  const pinned=pinnedNames.map(name=>rest.find(r=>r.name===name)).filter(Boolean);
+  const commitTime=r=>Date.parse(authoredCommits.get(r.name)?.date);
+  const recent=rest.filter(r=>!pinned.includes(r)&&Number.isFinite(commitTime(r))).sort((a,b)=>commitTime(b)-commitTime(a)||byRecent(a,b)).slice(0,Math.max(0,GRID_SIZE-pinned.length));
+  const list=[...pinned,...recent];
   grid.innerHTML = list.length ? list.map((r,i) => {
     const url = 'https://github.com/' + ACCOUNT + '/' + encodeURIComponent(r.name);
     const symbol = /lang|trans|locale|zh_/i.test(r.name) ? '文 / A' : /android|dex|gym/i.test(r.name) ? '⌘' : /ntfy/i.test(r.name) ? '↗' : '{ }';
-    const image = r.name.toLowerCase() === 'droidcar' ? 'https://raw.githubusercontent.com/ezn24/DroidCar/main/docs/images/icon.svg' : '';
-    const isRecent = i >= featured.length + starred.length;
-    const authored = isRecent ? authoredCommits.get(r.name) : null;
+    const isPinned = i < pinned.length;
+    const authored = authoredCommits.get(r.name);
     const dateValue = authored?.date ?? r.pushed_at;
     const date = Date.parse(dateValue);
     const dateText = Number.isNaN(date) ? '—' : dateFormat.format(date);
     const dateMarkup = authored
       ? `<a href="${url}/commit/${encodeURIComponent(authored.sha)}"><time datetime="${escapeHTML(dateValue)}">${dateText}</time></a>`
       : `<time datetime="${escapeHTML(dateValue)}">${dateText}</time>`;
-    return `${i===0 && featured.length?'<h3 class="repo-group-label">GitHub 釘選專案</h3>':''}${i===featured.length && starred.length?'<h3 class="repo-group-label">最多星的專案</h3>':''}${i===featured.length+starred.length && recent.length?'<h3 class="repo-group-label">最近提交的專案</h3>':''}<article class="repo-card"><div class="repo-art ${i%2 ? 'blue' : ''}" aria-hidden="true"><span class="art-symbol repo-fallback">${symbol}</span>${image?`<img class="repo-logo" src="${escapeHTML(image)}" alt="" loading="lazy" decoding="async">`:""}<span class="art-label">${escapeHTML(r.language || 'OPEN SOURCE')} / ${String(i+1).padStart(2,'0')}</span></div><div class="repo-content"><div class="repo-top"><span>${r.fork ? 'FORK / 衍生開發' : 'PUBLIC / 獨立倉庫'}</span><span>↗</span></div><h3><a href="${['cardeck-neo','droidcar'].includes(r.name.toLowerCase())?'./droidcar/':url}">${escapeHTML(r.name)}</a></h3><p>${escapeHTML(r.description || '在 GitHub 查看專案內容與最新進度。')}</p><div class="repo-meta"><span>● ${escapeHTML(r.language || '未標示語言')}</span><span>☆ ${Number(r.stargazers_count)||0}</span><span>⑂ ${Number(r.forks_count)||0}</span></div><div class="repo-footer"><span>${authored ? '我的最近提交' : '最近推送'}</span><span>${dateMarkup}</span></div></div></article>`;
+    return `<article class="repo-card"><div class="repo-art ${i%2 ? 'blue' : ''}" aria-hidden="true"><span class="art-symbol repo-fallback">${symbol}</span><span class="art-label">${escapeHTML(r.language || 'OPEN SOURCE')} / ${String(i+1).padStart(2,'0')}</span></div><div class="repo-content"><div class="repo-top"><span>${r.fork ? 'FORK / 衍生開發' : 'PUBLIC / 獨立倉庫'}</span><span class="repo-tag">${isPinned ? '釘選' : '最近提交'}</span></div><h3><a href="${url}">${escapeHTML(r.name)}</a></h3><p>${escapeHTML(r.description || '在 GitHub 查看專案內容與最新進度。')}</p><div class="repo-meta"><span>● ${escapeHTML(r.language || '未標示語言')}</span><span>☆ ${Number(r.stargazers_count)||0}</span><span>⑂ ${Number(r.forks_count)||0}</span></div><div class="repo-footer"><span>${authored ? '我的最近提交' : '最近推送'}</span><span>${dateMarkup}</span></div></div></article>`;
   }).join('') : '<p class="loading-card">這個分類目前沒有公開專案。</p>';
-  grid.querySelectorAll('.repo-logo').forEach(img=>{const art=img.closest('.repo-art');const ready=()=>{if(img.naturalWidth)art.classList.add('has-repo-logo');};img.addEventListener('load',ready,{once:true});img.addEventListener('error',()=>img.remove(),{once:true});if(img.complete){if(img.naturalWidth)ready();else img.remove();}});
 }
 function readCache() {
   try { const data=JSON.parse(localStorage.getItem(CACHE_KEY)); return Array.isArray(data?.repos) && Number.isFinite(data.time) ? data : null; } catch { return null; }
@@ -182,25 +184,39 @@ document.addEventListener('ui-language-change',()=>preferenceMenus.forEach(item=
 window.addEventListener('storage',()=>preferenceMenus.forEach(item=>item.render()));
 if('IntersectionObserver' in window){const navObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{const link=document.querySelector('.nav nav a[href="#'+entry.target.id+'"]');if(entry.isIntersecting)link?.setAttribute('aria-current','location');else link?.removeAttribute('aria-current');});},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('#projects,#translations,#about').forEach(section=>navObserver.observe(section));}
 
+const uiLabel=text=>window.uiText?window.uiText(text):text;
+const expandedPlatforms=new Set();
+function renderTranslationTotals(rows){
+  if(!rows.weblate||!rows.crowdin)return;
+  const strings=list=>list.reduce((sum,row)=>sum+(row.personalStatus==='available'&&Number.isInteger(row.personalCount)?row.personalCount:0),0);
+  const set=(id,value)=>{document.getElementById(id).textContent=value.toLocaleString('en-US');};
+  set('total-projects',rows.weblate.length+rows.crowdin.length);set('total-weblate',strings(rows.weblate));set('total-crowdin',strings(rows.crowdin));
+}
 let localizationLoadId = 0;
 let localizationLanguageHandler;
 async function loadLocalizationProgress(){
   const loadId = ++localizationLoadId;
   const languageHandlers = [];
+  const latestRows = {};
   let snapshot;
   try {const response=await fetch('./localization-progress.json?v=20261108-activity1&t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!response.ok)return;snapshot=await response.json();}catch{return;}
   if (loadId !== localizationLoadId) return;
   if (localizationLanguageHandler) document.removeEventListener('ui-language-change', localizationLanguageHandler);
   for(const platform of ['weblate','crowdin']){
     const container=document.getElementById(platform+'-projects');let displayedRows=snapshot[platform]||[];let checkedAt=snapshot[platform+'CheckedAt']||snapshot.checkedAt;let live=false;
-    function show(){container.innerHTML=displayedRows.map(row=>{
+    function show(){
+      latestRows[platform]=displayedRows;renderTranslationTotals(latestRows);
+      const sorted=[...displayedRows].sort((a,b)=>(b.personalCount||0)-(a.personalCount||0));
+      const expanded=expandedPlatforms.has(platform);
+      container.innerHTML=(expanded?sorted:sorted.slice(0,TOP_TRANSLATIONS)).map(row=>{
       const valid=value=>typeof value==='number'&&Number.isFinite(value)?Math.max(0,Math.min(100,value)):null;
       const percent=valid(row.percent),personal=valid(row.personalPercent);
       const knownPersonal=row.personalStatus==='available'&&personal!==null&&Number.isInteger(row.personalCount)&&Number.isInteger(row.personalTotal)&&row.personalTotal>0;
       const personalLabel=knownPersonal?`${row.personalCount} / ${row.personalTotal} · ${personal.toFixed(1)}%`:'';
       const personalDate=row.personalCheckedAt?new Date(row.personalCheckedAt).toLocaleString(document.documentElement.lang):'';
       return `<div class="translation-progress"><a href="${escapeHTML(row.url)}"><span>${escapeHTML(row.name)}</span><span class="progress-value">${percent===null?'—':percent.toFixed(1)+'%'}</span><span class="progress-arrow" aria-hidden="true">↗</span></a>${percent===null?'<span class="progress-note">目前無公開統計</span>':`<progress max="100" value="${percent}" aria-label="${escapeHTML(row.name)} ${escapeHTML(row.language||'zh-TW')}"></progress>`}${knownPersonal?`<div class="progress-detail personal-detail" title="${escapeHTML(personalDate)}"><span>我的參與</span><span>${personalLabel}</span></div><progress class="personal-progress" max="100" value="${personal}" aria-label="${escapeHTML(row.name)} personal participation"></progress>`:''}</div>`;
-    }).join('')+`<p class="progress-note"><span>${live?'公開統計同步於':'統計快照'}</span> ${escapeHTML(new Date(checkedAt).toLocaleString(document.documentElement.lang))}</p>`;window.translateUI?.(container);observeProgressCards(container);}
+    }).join('')+(sorted.length>TOP_TRANSLATIONS?`<button type="button" class="show-all" aria-expanded="${expanded}">${escapeHTML(expanded?uiLabel('只顯示前 5 項'):uiLabel('顯示全部 # 項').replace('#',sorted.length))} <span aria-hidden="true">${expanded?'↑':'↓'}</span></button>`:'')+`<p class="progress-note"><span>${live?'公開統計同步於':'統計快照'}</span> ${escapeHTML(new Date(checkedAt).toLocaleString(document.documentElement.lang))}</p>`;window.translateUI?.(container);observeProgressCards(container);
+      container.querySelector('.show-all')?.addEventListener('click',()=>{if(expanded)expandedPlatforms.delete(platform);else expandedPlatforms.add(platform);show();container.querySelector('.show-all')?.focus({preventScroll:expanded});if(expanded)container.closest('.platform').scrollIntoView({block:'nearest'});});}
     show();languageHandlers.push(show);
     const key='ezn24-localization-'+platform+'-v7-history';let cached;try{cached=JSON.parse(localStorage.getItem(key))}catch{}
     if(cached&&Array.isArray(cached.rows)&&cached.rows.length>0&&displayedRows.every(row => cached.rows.some(item => item.api === row.api))&&Date.now()-cached.time<6*60*60*1000){displayedRows=displayedRows.map(fresh=>{

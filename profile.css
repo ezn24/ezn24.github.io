@@ -30,3 +30,19 @@ body{font-family:Inter,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-se
 
 /* Repository-owned brand assets, preserving original colors. */
 .repo-art .repo-logo{position:absolute;width:120px;height:120px;max-width:64%;max-height:68%;object-fit:contain;opacity:0;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .25s}.repo-art.has-repo-logo .repo-logo{opacity:1}.repo-art.has-repo-logo .repo-fallback{visibility:hidden}.repo-card:hover .repo-logo{transform:scale(1.12) translateY(-4px)}
+
+/* Featured project, translation totals and readable small text. */
+.featured{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);border:1px solid var(--line);margin-bottom:32px}.featured[hidden]{display:none}
+.featured-copy{padding:34px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.featured-icon{display:block;width:88px;height:88px;border-radius:22.5%;margin-bottom:26px}
+.featured .eyebrow{margin:0 0 10px;color:var(--accent)}.featured h3{font:620 clamp(32px,3.6vw,50px)/1.1 Archivo,"Noto Sans TC",sans-serif;font-stretch:118%;letter-spacing:-.045em;margin:0 0 16px}
+.featured-text{font-size:15px;line-height:1.75;color:var(--muted);margin:0 0 14px}.featured-meta{font:12px/1.6 "Geist Mono",monospace;color:var(--muted);margin:0 0 26px}.featured-actions{display:flex;flex-wrap:wrap;gap:10px}
+.featured-shot{display:flex;align-items:center;border-left:1px solid var(--line);background:var(--sunken);padding:28px;overflow:hidden}.featured-shot img{display:block;width:100%;height:auto;border:1px solid var(--line);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.featured-shot:hover img{transform:scale(1.02)}
+.repo-art{height:140px}.repo-art .art-symbol,.repo-art.blue .art-symbol{font-size:70px}.repo-tag{color:var(--accent)}
+.translation-totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 28px;border:1px solid var(--line)}.translation-totals>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:26px 30px;border-right:1px solid var(--line)}.translation-totals>div:last-child{border-right:0}
+.translation-totals dt{font-size:13px;line-height:1.6;color:var(--muted)}.translation-totals dd{margin:0 0 10px;font:620 clamp(38px,5vw,68px)/1 Archivo,sans-serif;font-stretch:118%;letter-spacing:-.045em}
+.show-all{width:100%;margin-top:14px;padding:13px 16px;border:1px solid var(--line);background:transparent;font-size:13px;transition:background .2s,color .2s}.show-all:hover{background:var(--ink);color:var(--bg)}
+.repo-top,.repo-meta,.repo-footer,.data-status,.progress-note,.progress-detail,.principles span{font-size:11px}.repo-card p,.platform-intro,.principles p{font-size:13px}.filters button,.refresh,.languages{font-size:12px}.footnote,.platform-note{font-size:12px}.translation-progress>a{font-size:14px}.translation-progress .progress-value{font-size:12px}
+@media(max-width:900px){.featured{grid-template-columns:minmax(0,1fr)}.featured-shot{border-left:0;border-top:1px solid var(--line);padding:18px}}
+@media(max-width:600px){.featured-copy{padding:24px}.featured-icon{width:76px;height:76px}.translation-totals{grid-template-columns:minmax(0,1fr)}.translation-totals>div{border-right:0;border-bottom:1px solid var(--line);padding:18px 22px}.translation-totals>div:last-child{border-bottom:0}.hero-description{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.featured-shot img{transition:none}}
+@media(max-width:600px){.repo-art{display:none}.featured-actions{flex-wrap:nowrap}.featured-actions .button{gap:14px;padding-inline:16px}}

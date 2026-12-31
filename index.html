@@ -12,10 +12,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@118,620;118,800&family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./profile.css?v=20261130-droidcar-only">
-  <link rel="stylesheet" href="./shared-motion.css?v=1">
-  <script src="./i18n.js?v=20261116-recent2" defer></script>
-  <script src="./profile.js?v=20261206-droidcar-main" defer></script>
+  <link rel="stylesheet" href="./profile.css?v=20261231-featured">
+  <link rel="stylesheet" href="./shared-motion.css?v=2">
+  <script src="./i18n.js?v=20261231-featured" defer></script>
+  <script src="./profile.js?v=20261231-featured" defer></script>
   <script src="./scroll-instrument.js?v=20261028-smooth6" defer></script>
 </head>
 <body>
@@ -55,15 +55,31 @@
     <section id="projects" aria-labelledby="projects-title">
       <div class="section-label"><span><b>02</b> / In the making</span><span>PUBLIC REPOSITORIES</span></div>
       <div class="section-heading"><div><p class="eyebrow">不只是放在那裡的程式碼</p><h2 id="projects-title">最近，<em>在做什麼。</em></h2></div><a class="text-link" href="https://github.com/ezn24?tab=repositories">所有 repositories ↗</a></div>
+      <article id="featured" class="featured">
+        <div class="featured-copy">
+          <img class="featured-icon" src="https://raw.githubusercontent.com/ezn24/DroidCar/main/docs/images/icon.svg" width="88" height="88" alt="">
+          <p class="eyebrow">主打專案</p>
+          <h3>DroidCar</h3>
+          <p class="featured-text">讓 Android 手機像 iPhone 一樣連上 CarPlay 車機，無須 Root。</p>
+          <p id="featured-meta" class="featured-meta">Kotlin · Android 12+</p>
+          <div class="featured-actions"><a class="button primary" href="./droidcar/"><span>查看專頁</span> <span aria-hidden="true">→</span></a><a class="button" href="https://github.com/ezn24/DroidCar"><span>GitHub</span> <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="featured-shot" href="./droidcar/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/ezn24/DroidCar/main/docs/screenshots/car-1280x720.png" width="1280" height="720" alt="" loading="lazy"></a>
+      </article>
       <div class="repo-toolbar"><div class="filters" role="group" aria-label="篩選專案"><button type="button" class="active" data-filter="all" aria-pressed="true">全部</button><button type="button" data-filter="original" aria-pressed="false">獨立倉庫</button><button type="button" data-filter="fork" aria-pressed="false">Fork / 衍生開發</button></div><button type="button" id="refresh" class="refresh">↻ 更新</button></div>
       <p id="repo-status" class="data-status" role="status">正在讀取 GitHub 公開資料…</p>
       <div id="repo-grid" class="repo-grid" aria-busy="true"><div class="loading-card">正在載入近期專案…</div></div>
       <noscript><p>請啟用 JavaScript 以查看即時 repo 資料，或<a href="https://github.com/ezn24?tab=repositories">直接到 GitHub 查看</a>。</p></noscript>
-      <p class="footnote">釘選、星數榜與最近提交各自排序，可重複顯示專案。最近提交依我在公開分支上署名的提交排序，每 6 小時排程更新。</p>
+      <p class="footnote">先列出 GitHub 釘選，再依我在公開分支上署名的最近提交補足，每個專案只出現一次。提交資料每 6 小時排程更新。</p>
     </section>
     <section id="translations" aria-labelledby="translation-title">
       <div class="section-label"><span><b>03</b> / Lost? In translation.</span><span>TRADITIONAL CHINESE LOCALIZATION</span></div>
       <div class="section-heading"><div><p class="eyebrow">讓好用的工具，少一道語言門檻</p><h2 id="translation-title">開源世界，<br><em>也有熟悉的語言。</em></h2></div><p class="section-description">參與繁體中文翻譯與在地化。<br>不只換一種語言，也希望介面讀起來更自然。</p></div>
+      <dl class="translation-totals">
+        <div><dt>參與的翻譯項目</dt><dd id="total-projects">—</dd></div>
+        <div><dt>Weblate 現存譯文中我參與的字串</dt><dd id="total-weblate">—</dd></div>
+        <div><dt>Crowdin 歷年翻譯字串</dt><dd id="total-crowdin">—</dd></div>
+      </dl>
       <div class="translation-columns">
         <article class="platform"><header><div><p class="micro">01 / TRANSLATION PLATFORM</p><h3>Weblate<span class="platform-dot green"></span></h3></div><a class="square-link" href="https://hosted.weblate.org/user/ezn24/" aria-label="前往 ezn24 的 Weblate 個人頁">↗</a></header><p class="platform-intro">從日常通知到開源應用，讓介面更貼近繁中使用習慣。</p><div id="weblate-projects" class="translation-list"></div><p class="platform-note">列出完整貢獻清單，包含商店說明與其他元件；個別語言分開統計。</p></article>
         <article class="platform"><header><div><p class="micro">02 / TRANSLATION PLATFORM</p><h3>Crowdin<span class="platform-dot orange"></span></h3></div><a class="square-link" href="https://crowdin.com/profile/ezn24" aria-label="前往 ezn24 的 Crowdin 個人頁">↗</a></header><p class="platform-intro">參與密碼管理、桌面工具與 Android 應用等專案的翻譯。</p><div id="crowdin-projects" class="translation-list"></div><p class="platform-note">個人頁「Contributed」列出 14 個項目。</p></article>
