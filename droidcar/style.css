@@ -35,3 +35,4 @@ h2 em{font:inherit;font-stretch:118%;color:transparent;-webkit-text-stroke:1.6px
 @media(min-width:1524px){.product-main,.has-scroll-instrument .product-main{margin-inline:auto}}
 @media(max-width:1023px){.product-main,.has-scroll-instrument .product-main{margin-inline:22px}}
 @media(max-width:600px){.product-main,.has-scroll-instrument .product-main{margin-inline:14px}.product-main .wrap{width:calc(100% - 36px)}.section-label{font-size:8px;letter-spacing:.5px}h2{margin-top:34px}.hero:before{left:-24px}.hero:after{right:-24px}}
+.hero .icon{width:clamp(116px,11vw,152px);height:auto;margin:28px auto 24px;border-radius:22.5%}
